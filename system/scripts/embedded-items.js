@@ -2,6 +2,7 @@
 // actor-scoped REST API (/actors/:actorId/items) and linked to the actor.
 
 import { normalizeUpdate } from './document-updates.js'
+import { getDefaultItemImg } from '../item/item.js'
 
 /**
  * Retorna os itens vinculados ao ator, priorizando a coleção/array local do próprio ator.
@@ -141,7 +142,7 @@ export async function createEmbeddedItems(actor, itemsData) {
         name: entry.name,
         type: entry.type,
         data: itemData,
-        imgUrl: entry.imgUrl ?? entry.img ?? '',
+        imgUrl: entry.imgUrl || entry.img || getDefaultItemImg(entry.type),
         flags: entry.flags
       })
     } else {
@@ -149,7 +150,7 @@ export async function createEmbeddedItems(actor, itemsData) {
         name: entry.name,
         type: entry.type,
         data: itemData,
-        imgUrl: entry.imgUrl ?? entry.img ?? '',
+        imgUrl: entry.imgUrl || entry.img || getDefaultItemImg(entry.type),
         flags: entry.flags
       })
     }

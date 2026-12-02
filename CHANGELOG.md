@@ -3,6 +3,20 @@
 All notable changes to this project are documented here.
 Each release tag `vX.Y.Z` publishes the section headed `## [X.Y.Z]` as its release notes.
 
+## [2.1.0]
+
+### Changed
+- Redesign completo das fichas de ator (Vampiro, Ghoul, Lobisomem, Caçador, Mortal, SPC e Grupo) e fichas de item com estética gótica escura, preservando temas customizáveis por splat, banners do cabeçalho e fonte `Modesto Condensed` no modo travado.
+- Molduras ornamentadas individuais por splat (Vampiro, Lobisomem, Caçador e Mortal) aplicadas ao retrato das fichas de ator.
+- Dock lateral de abas fundido à janela sem emenda, caixas de dano chanfradas (17px), pips 3D, painéis esculpidos e exibição do ícone real do item nos slots dinâmicos (Clã, Tribo, Augúrio, Credo, Predador, Ressonância).
+- Fichas de item padronizadas em tema escuro (`580×540`), com abas proporcionais em linha única e melhor espaçamento interno.
+
+### Fixed
+- Banner inferior da ficha de ator não sobrepõe mais o final das Habilidades nem a aba de Experiência; coluna `Quantidade` de Experiência não quebra mais palavra.
+- Nome do personagem no retrato travado permanece sempre em uma única linha sem vazar sobre a seção de Atributos.
+- Criação de itens (incluindo `power` pela barra lateral ou pela ficha) agora aplica e exibe o ícone padrão do tipo em `imgUrl`.
+- Corrigido ciclo infinito da variável `--werewolf-color-3` em `mortal-styling.less`.
+
 ## [2.0.5]
 
 ### Fixed

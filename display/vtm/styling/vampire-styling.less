@@ -417,3 +417,36 @@
   background-color: #9b0b00;
   border-color: #330300;
 }
+
+
+/* ==========================================================================
+   Vampire Sheet Theme Tokens & Blood Tab Styling
+   ========================================================================== */
+.loom-window.wod5e.actor.sheet.vampire {
+  --rd-s1: var(--vampire-color-1, #650202);
+  --rd-s2: var(--vampire-color-3, #f51f1f);
+  --rd-s-hi: #ff8f8f;
+  --rd-s-deep: #2c0202;
+  --rd-glow: rgba(224, 43, 43, 0.36);
+  --rd-soft: rgba(116, 13, 13, 0.26);
+  --rd-line: rgba(216, 67, 67, 0.42);
+  --rd-trim: rgba(216, 67, 67, 0.22);
+  --rd-frame: url("/marketplace/rulesets/wod5e/assets/ui/frames/vampire-portrait-frame.png");
+}
+
+.loom-window.item.sheet.vampire {
+  --rd-s1: var(--vampire-color-1, #650202);
+  --rd-s2: var(--vampire-color-3, #f51f1f);
+  --rd-s-deep: #2c0202;
+  --rd-glow: rgba(224, 43, 43, 0.34);
+  --rd-soft: rgba(116, 13, 13, 0.24);
+  --rd-line: rgba(216, 67, 67, 0.42);
+}
+
+.loom-window.wod5e.actor.sheet.vampire .tab[data-tab="blood"] .resource-contents:not(.prosemirror-resource),
+.loom-window.wod5e.actor.sheet.vampire .tab[data-tab="blood"] input.resource,
+.loom-window.wod5e.actor.sheet.vampire .tab[data-tab="blood"] .resource {
+  background: rgba(11, 10, 14, 0.8) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 6px !important;
+}

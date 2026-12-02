@@ -229,8 +229,6 @@
 }
 
 /*__WOD5E_ORDER_00703__*/
-.item.sheet .tabs-container nav.tabs,
-.item.sheet .tabs-container nav.sheet-tabs,
 .dialog-app.sheet .tabs-container nav.tabs,
 .dialog-app.sheet .tabs-container nav.sheet-tabs {
   background-color: white !important;
@@ -243,8 +241,6 @@
 }
 
 /*__WOD5E_ORDER_00704__*/
-.item.sheet .tabs-container nav.tabs div,
-.item.sheet .tabs-container nav.sheet-tabs div,
 .dialog-app.sheet .tabs-container nav.tabs div,
 .dialog-app.sheet .tabs-container nav.sheet-tabs div {
   padding: 0 5px !important;
@@ -252,8 +248,6 @@
 }
 
 /*__WOD5E_ORDER_00705__*/
-.item.sheet .tabs-container nav.tabs span,
-.item.sheet .tabs-container nav.sheet-tabs span,
 .dialog-app.sheet .tabs-container nav.tabs span,
 .dialog-app.sheet .tabs-container nav.sheet-tabs span {
   color: black !important;
@@ -262,18 +256,9 @@
 }
 
 /*__WOD5E_ORDER_00709__*/
-.item.sheet .tabs-container nav.tabs span,
-.item.sheet .tabs-container nav.sheet-tabs span,
 .dialog-app.sheet .tabs-container nav.tabs span,
 .dialog-app.sheet .tabs-container nav.sheet-tabs span {
   font-size: 13px !important;
-  /* Antes `nowrap`: 5 abas (a última, "Configurações de Item", é comprida) numa única
-     linha ficavam ~24px mais largas que a janela padrão (530px) — o `.tabs-container`
-     não tinha scroll próprio, então esse overflow vazava pro `.window-content` (que tem
-     overflow:auto), abrindo uma barra de rolagem horizontal pra JANELA INTEIRA por causa
-     só da barra de abas. `flex-wrap` acima faz sobrar aba pra segunda linha em vez de
-     estourar a largura — sem barra nenhuma, em qualquer largura de janela.
-  */
   white-space: normal !important;
 }
 

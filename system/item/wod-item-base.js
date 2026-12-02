@@ -8,6 +8,7 @@ import { _onFormatDataId } from './scripts/on-format-data-id.js'
 import { _onSyncFromDataItem, _onSyncToDataItems } from './scripts/item-syncing.js'
 import { updateItemData } from '../scripts/embedded-items.js'
 import { normalizeUpdate } from '../scripts/document-updates.js'
+import { getDefaultItemImg } from './item.js'
 // Mixin
 const { LoomHandlebarsMixin } = Loom
 
@@ -29,8 +30,8 @@ export class WoDItemBase extends LoomHandlebarsMixin(
     },
     classes: ['wod5e', 'item', 'sheet'],
     position: {
-      width: 530,
-      height: 400
+      width: 580,
+      height: 540
     },
     actions: {
       addDice: _onAddDice,
@@ -246,9 +247,9 @@ export class WoDItemBase extends LoomHandlebarsMixin(
       ...data,
 
       name: item.name,
-      // Loom chama esse campo `imgUrl` (não `img`, convenção do sistema original) — o template lia
-      // sempre undefined, então a imagem nunca aparecia mesmo depois de trocar e salvar certo.
-      img: item.imgUrl,
+      // Loom chama esse campo `imgUrl` (não `img`, convenção do sistema original) — fallback pro
+      // ícone padrão do tipo evita imagem quebrada em itens criados sem `imgUrl`.
+      img: item.imgUrl || item.img || getDefaultItemImg(item.type),
 
       locked,
 
@@ -292,7 +293,12 @@ export class WoDItemBase extends LoomHandlebarsMixin(
       if (pm.shadowRoot && !pm.shadowRoot.querySelector('[data-wod5e-image-sizing]')) {
         const style = document.createElement('style')
         style.dataset.wod5eImageSizing = ''
-        style.textContent = '.loom-pm__content img, .ProseMirror img { display: block; margin: 0 auto; max-width: min(100%, 150px) !important; max-height: 150px !important; width: auto !important; height: auto !important; object-fit: contain; }'
+        style.textContent = `
+          .loom-pm__content, .ProseMirror { color: #f1ebe4 !important; scrollbar-width: thin; scrollbar-color: rgba(255,255,255,0.22) transparent; }
+          .loom-pm__content p, .ProseMirror p { color: #f1ebe4 !important; }
+          .loom-pm__content hr, .ProseMirror hr { border: none; border-top: 1px solid rgba(255,255,255,0.14); }
+          .loom-pm__content img, .ProseMirror img { display: block; margin: 0 auto; max-width: min(100%, 150px) !important; max-height: 150px !important; width: auto !important; height: auto !important; object-fit: contain; }
+        `
         pm.shadowRoot.appendChild(style)
       }
       const btn = pm.querySelector('button.editor-edit, button.toggle, button')
@@ -319,7 +325,9 @@ export class WoDItemBase extends LoomHandlebarsMixin(
     // Add a new sheet styling depending on the type of sheet
     const system = this.document.system || this.document.data || {}
     const actorSystem = this.document.parent?.system || this.document.parent?.systemData || {}
-    const gamesystem = system.gamesystem || actorSystem.gamesystem || 'mortal'
+    const typeSplat = globalThis.WOD5E?.ItemTypes?.getList?.({})?.[this.document.type]?.splat
+    const fallbackSplat = ['vampire', 'werewolf', 'hunter'].includes(typeSplat) ? typeSplat : 'mortal'
+    const gamesystem = system.gamesystem || actorSystem.gamesystem || fallbackSplat
     if (gamesystem === 'vampire') {
       html.classList.remove('hunter', 'werewolf', 'mortal')
       html.classList.add('vampire')

@@ -232,3 +232,43 @@
   background-color: var(--system-color-5);
   border-color: #cc6d28;
 }
+
+
+/* ==========================================================================
+   Hunter Sheet Theme Tokens & Despair Styling
+   ========================================================================== */
+.loom-window.wod5e.actor.sheet.hunter {
+  --rd-s1: var(--hunter-color-1, #cc6d28);
+  --rd-s2: var(--hunter-color-3, #ff8f00);
+  --rd-s-hi: #ffd494;
+  --rd-s-deep: #451c00;
+  --rd-glow: rgba(255, 143, 0, 0.36);
+  --rd-soft: rgba(154, 64, 0, 0.26);
+  --rd-line: rgba(255, 143, 0, 0.45);
+  --rd-trim: rgba(240, 123, 29, 0.24);
+  --rd-frame: url("/marketplace/rulesets/wod5e/assets/ui/frames/hunter-portrait-frame.png");
+}
+
+.loom-window.item.sheet.hunter {
+  --rd-s1: var(--hunter-color-1, #cc6d28);
+  --rd-s2: var(--hunter-color-3, #ff8f00);
+  --rd-s-deep: #451c00;
+  --rd-glow: rgba(255, 143, 0, 0.34);
+  --rd-soft: rgba(154, 64, 0, 0.26);
+  --rd-line: rgba(255, 143, 0, 0.45);
+}
+
+.loom-window.wod5e.actor.sheet.hunter .despair-box .despair-toggle {
+  width: 17px !important;
+  height: 17px !important;
+  border-radius: 3px !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  background: linear-gradient(180deg, #25242d 0%, #131218 100%) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), inset 0 -2px 3px rgba(0, 0, 0, 0.85) !important;
+}
+
+.loom-window.wod5e.actor.sheet.hunter .despair-box .despair-toggle.active {
+  border-color: var(--rd-s2) !important;
+  background: radial-gradient(circle at 35% 30%, var(--rd-s-hi), var(--rd-s2) 55%, var(--rd-s1)) !important;
+  box-shadow: 0 0 8px var(--rd-glow) !important;
+}

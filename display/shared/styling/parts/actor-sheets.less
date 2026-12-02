@@ -1188,3 +1188,485 @@
 .actor.sheet .tab[data-tab="experience"] .experience-entry .xp-control {
   flex: 0 0 auto;
 }
+
+
+/* ==========================================================================
+   WOD5E Actor Sheet — Dark Gothic Tactile Architecture
+   Appended after ordered rules so splat/theme cascades stay intact.
+   ========================================================================== */
+
+/* Base Splat Design Tokens (default vampire palette; overridden per splat) */
+.loom-window.wod5e.actor.sheet {
+  --rd-s1: var(--vampire-color-1, #650202);
+  --rd-s2: var(--vampire-color-3, #f51f1f);
+  --rd-s-hi: #ff8f8f;
+  --rd-s-deep: #2c0202;
+  --rd-glow: rgba(224, 43, 43, 0.36);
+  --rd-soft: rgba(116, 13, 13, 0.26);
+  --rd-line: rgba(216, 67, 67, 0.42);
+  --rd-trim: rgba(216, 67, 67, 0.22);
+  --rd-frame: url("/marketplace/rulesets/wod5e/assets/ui/frames/vampire-portrait-frame.png");
+  --rd-ink: #f1ebe4;
+  --rd-muted: #aba39f;
+
+  background-color: #111015 !important;
+  background-blend-mode: normal !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.82), 0 0 18px rgba(0, 0, 0, 0.5) !important;
+}
+
+.loom-window.wod5e.actor.sheet .loom-window-header .loom-window-title {
+  visibility: hidden !important;
+}
+
+.loom-window.wod5e.actor.sheet .loom-window-body {
+  display: flex !important;
+  flex-direction: column !important;
+  padding: 0 !important;
+  border-radius: 7px;
+  color: var(--rd-ink);
+}
+
+.loom-window.wod5e.actor.sheet .loom-window-body > section.tab.active {
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  height: auto !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  scrollbar-width: none !important;
+  padding: 14px 18px 20px 18px !important;
+}
+
+.loom-window.wod5e.actor.sheet .loom-window-body > section.tab.active::-webkit-scrollbar {
+  display: none !important;
+}
+
+/* Bottom type banner stays in normal flex flow below the scroll area (never overlaps) */
+.loom-window.wod5e.actor.sheet .loom-window-body > div:last-child {
+  flex: 0 0 auto !important;
+}
+
+.loom-window.wod5e.actor.sheet .sheet-banner {
+  position: static !important;
+  bottom: auto !important;
+  margin: 0 !important;
+  width: 100% !important;
+  padding: 5px 12px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+  color: #f6efe6 !important;
+  background: linear-gradient(180deg, var(--rd-s1) 0%, var(--rd-s-deep) 100%) !important;
+  border-top: 1px solid var(--rd-line) !important;
+  border-radius: 0 0 7px 7px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14) !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85) !important;
+}
+
+/* Left Floating Dock — seamlessly fused to window, borderless icons + glowing active rail */
+.loom-window.wod5e.actor.sheet .tabs-container {
+  top: 34px !important;
+  right: calc(100% - 1px) !important;
+  left: auto !important;
+  width: 50px !important;
+  border-radius: 10px 0 0 10px !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-right: none !important;
+  background: linear-gradient(90deg, #0f0e13 0%, #141319 100%) !important;
+  box-shadow: -8px 8px 22px rgba(0, 0, 0, 0.65) !important;
+  z-index: 20 !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs {
+  padding: 6px 0 !important;
+  gap: 2px !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs > [data-tab] {
+  position: relative !important;
+  width: 100% !important;
+  height: 40px !important;
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  margin: 0 !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs > [data-tab] .navicon {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #9e9694 !important;
+  transition: color 0.15s ease !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs > [data-tab]:hover {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.06), transparent) !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs > [data-tab]:hover .navicon {
+  color: #ffffff !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs > [data-tab].active {
+  background: radial-gradient(circle at 22% 50%, var(--rd-glow) 0%, transparent 74%) !important;
+  border: none !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs > [data-tab].active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 8px;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: var(--rd-s2);
+  box-shadow: 0 0 8px var(--rd-s2);
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs > [data-tab].active .navicon,
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs > [data-tab].active .navicon .wod5e-symbol {
+  background: transparent !important;
+  border: none !important;
+  color: #ffffff !important;
+  text-shadow: 0 0 10px var(--rd-glow) !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .lock-btn {
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  min-height: 36px !important;
+  margin-top: 8px !important;
+  background: rgba(255, 255, 255, 0.04) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 6px !important;
+  color: #a8a09d !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .lock-btn:hover {
+  background: var(--rd-soft) !important;
+  border-color: var(--rd-line) !important;
+  color: #ffffff !important;
+}
+
+/* Hero Header (preserves default Actor_Header_Background.webp AND custom player headerbg) */
+.loom-window.wod5e.actor.sheet .actor-header {
+  position: relative;
+  padding: 38px 18px 12px 18px !important;
+  border-bottom: 1px solid var(--rd-line) !important;
+  box-shadow: inset 0 -22px 28px -16px rgba(10, 9, 13, 0.92);
+  border-radius: 7px 7px 0 0 !important;
+  gap: 10px;
+}
+
+/* Portrait with real per-splat ornate PNG frame overlay */
+.loom-window.wod5e.actor.sheet .actor-header .header-profile {
+  flex: 0 0 auto;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .header-profile-img {
+  position: relative !important;
+  width: 204px !important;
+  height: 204px !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.8));
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .header-profile-img img.profile-img {
+  width: 178px !important;
+  height: 178px !important;
+  max-width: 178px !important;
+  max-height: 178px !important;
+  min-width: 178px !important;
+  min-height: 178px !important;
+  object-fit: cover !important;
+  border: none !important;
+  border-radius: 2px !important;
+  display: block;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .header-profile-img::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--rd-frame) center / contain no-repeat;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .header-profile .name-field {
+  width: 178px !important;
+  bottom: 14px !important;
+  z-index: 4;
+  background: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.78) 45%, rgba(0, 0, 0, 0.92) 100%);
+  padding: 4px 6px 2px 6px;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .header-profile .name-field h1.charname,
+.loom-window.wod5e.actor.sheet .actor-header .header-profile .name-field .charname {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  font-size: 24px !important;
+  line-height: 1.15 !important;
+  margin: 0 !important;
+  text-align: center !important;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .header-profile .name-field input.charname {
+  font-size: 20px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  line-height: 1.2 !important;
+  text-align: center !important;
+}
+
+/* Header sculpted translucent plaques */
+.loom-window.wod5e.actor.sheet .actor-header .header-fields .field-section {
+  width: 100% !important;
+  max-width: 330px;
+  background: linear-gradient(180deg, rgba(22, 20, 28, 0.84) 0%, rgba(12, 11, 16, 0.9) 100%);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  padding: 7px 10px;
+  margin-bottom: 7px;
+  box-shadow:
+    0 6px 16px rgba(0, 0, 0, 0.58),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 -2px 5px rgba(0, 0, 0, 0.65);
+  box-sizing: border-box;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .field-header,
+.loom-window.wod5e.actor.sheet .actor-header .resource-label {
+  color: #f3ece4 !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .resource,
+.loom-window.wod5e.actor.sheet .actor-header input:not(.charname) {
+  background: rgba(8, 7, 11, 0.55) !important;
+  border: 1px solid rgba(255, 255, 255, 0.11) !important;
+  border-radius: 5px !important;
+  min-height: 30px !important;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.65) !important;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .resource.health,
+.loom-window.wod5e.actor.sheet .actor-header .resource.willpower {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 2px 0 !important;
+  min-height: 26px !important;
+}
+
+/* Item icon inside Clan / Tribe / Auspice / Creed / Drive / Predator / Resonance slots */
+.loom-window.wod5e.actor.sheet .resource .data-item-icon {
+  width: 20px !important;
+  height: 20px !important;
+  min-width: 20px !important;
+  max-width: 20px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  margin-right: 6px !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  flex: 0 0 auto !important;
+}
+
+.loom-window.wod5e.actor.sheet .resource:has(.data-item),
+.loom-window.wod5e.actor.sheet .header-fields-right .shared-row .resource {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  padding: 4px 28px 4px 10px !important;
+  gap: 0 !important;
+}
+
+.loom-window.wod5e.actor.sheet .resource .data-item {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  text-align: left !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+.loom-window.wod5e.actor.sheet .resource .edit-data-item,
+.loom-window.wod5e.actor.sheet .resource .add-data-item {
+  right: 8px !important;
+}
+
+/* Rouse & Rage seal buttons */
+.loom-window.wod5e.actor.sheet .rouse-button,
+.loom-window.wod5e.actor.sheet .rage-button {
+  width: 34px !important;
+  max-width: 34px !important;
+  height: 34px !important;
+  margin: 0 0 0 8px !important;
+  border-radius: 7px !important;
+  background: radial-gradient(circle at 32% 25%, var(--rd-s2) 0%, var(--rd-s1) 62%, var(--rd-s-deep) 100%) !important;
+  border: 1px solid rgba(255, 210, 210, 0.32) !important;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.7), 0 0 10px var(--rd-glow), inset 0 1px 1px rgba(255, 255, 255, 0.22) !important;
+  color: #ffffff !important;
+}
+
+.loom-window.wod5e.actor.sheet .rouse-button:hover,
+.loom-window.wod5e.actor.sheet .rage-button:hover {
+  filter: brightness(1.15);
+}
+
+/* Splat action buttons */
+.loom-window.wod5e.actor.sheet button.vampire-button,
+.loom-window.wod5e.actor.sheet button.werewolf-button,
+.loom-window.wod5e.actor.sheet button.hunter-button {
+  background: linear-gradient(180deg, var(--rd-s2) 0%, var(--rd-s1) 55%, var(--rd-s-deep) 100%) !important;
+  border: 1px solid rgba(255, 200, 200, 0.28) !important;
+  border-radius: 5px !important;
+  color: #ffffff !important;
+  padding: 4px 10px !important;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.2) !important;
+  transition: filter 0.14s ease;
+}
+
+.loom-window.wod5e.actor.sheet button.vampire-button:hover,
+.loom-window.wod5e.actor.sheet button.werewolf-button:hover,
+.loom-window.wod5e.actor.sheet button.hunter-button:hover {
+  filter: brightness(1.14);
+}
+
+/* Sculpted Recessed Body Panels */
+.loom-window.wod5e.actor.sheet .stats-container,
+.loom-window.wod5e.actor.sheet .item-list .category {
+  background: linear-gradient(180deg, rgba(11, 10, 14, 0.84) 0%, rgba(18, 17, 23, 0.9) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 7px !important;
+  box-shadow:
+    inset 0 2px 10px rgba(0, 0, 0, 0.78),
+    inset 0 0 0 1px var(--rd-trim),
+    0 6px 16px rgba(0, 0, 0, 0.42) !important;
+  padding: 8px 10px !important;
+}
+
+.loom-window.wod5e.actor.sheet .resource-header {
+  border-bottom: 1px solid transparent !important;
+  border-image: linear-gradient(90deg, transparent, var(--rd-line), var(--rd-s2), var(--rd-line), transparent) 1 !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+  color: #f0e8df !important;
+  padding-bottom: 4px !important;
+  margin-bottom: 8px !important;
+}
+
+.loom-window.wod5e.actor.sheet .stats-container .stats-footer {
+  background: rgba(255, 255, 255, 0.03) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09) !important;
+  border-top: none !important;
+  padding: 5px 0 !important;
+  margin-bottom: 6px !important;
+  border-radius: 4px 4px 0 0;
+}
+
+.loom-window.wod5e.actor.sheet .stats-container .stats-footer .field-header {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.14em !important;
+  text-transform: uppercase !important;
+  color: var(--rd-muted) !important;
+}
+
+.loom-window.wod5e.actor.sheet .stats-container.skills .stats-footer {
+  display: none !important;
+}
+
+.loom-window.wod5e.actor.sheet .stats-container .stats-list .attribute,
+.loom-window.wod5e.actor.sheet .stats-container .stats-list .skill {
+  padding: 3px 6px;
+  border-radius: 4px;
+  transition: background 0.12s ease;
+}
+
+.loom-window.wod5e.actor.sheet .stats-container .stats-list .attribute:hover,
+.loom-window.wod5e.actor.sheet .stats-container .stats-list .skill:hover {
+  background: rgba(255, 255, 255, 0.045);
+}
+
+/* Specialty wax badge "S" */
+.loom-window.wod5e.actor.sheet .specialty {
+  top: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 16px !important;
+  height: 16px !important;
+  border-radius: 50% !important;
+  font-size: 9px !important;
+  color: #ffffff !important;
+  background: radial-gradient(circle at 35% 30%, var(--rd-s2), var(--rd-s1) 70%, var(--rd-s-deep)) !important;
+  border: 1px solid rgba(255, 200, 200, 0.3) !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.7), 0 0 6px var(--rd-glow) !important;
+  text-shadow: none !important;
+}
+
+/* Clean inputs & selects inside tabs */
+.loom-window.wod5e.actor.sheet section.tab input:not([type="checkbox"]):not([type="radio"]),
+.loom-window.wod5e.actor.sheet section.tab select,
+.loom-window.wod5e.actor.sheet section.tab textarea {
+  background: rgba(8, 7, 11, 0.72) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 5px !important;
+  color: var(--rd-ink) !important;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.65);
+}
+
+.loom-window.wod5e.actor.sheet section.tab input:focus,
+.loom-window.wod5e.actor.sheet section.tab select:focus,
+.loom-window.wod5e.actor.sheet section.tab textarea:focus {
+  border-color: var(--rd-s2) !important;
+  outline: none !important;
+}
+
+/* Experience Tab — fix "Quantidad\ne" wrap while keeping exp-gain/spend icons intact */
+.loom-window.wod5e.actor.sheet .tab[data-tab="experience"] .xp-header {
+  grid-template-columns: minmax(0, 1fr) 86px 56px !important;
+  background: rgba(0, 0, 0, 0.42) !important;
+  border-bottom: 1px solid var(--rd-line) !important;
+}
+
+.loom-window.wod5e.actor.sheet .tab[data-tab="experience"] .xp-header .xp-amount {
+  white-space: nowrap !important;
+}
+
+.loom-window.wod5e.actor.sheet .tab[data-tab="experience"] .experience-entry {
+  grid-template-columns: 22px minmax(0, 1fr) 86px 56px !important;
+  border: 1px solid rgba(255, 255, 255, 0.06) !important;
+  background: rgba(0, 0, 0, 0.3) !important;
+}
+
+.loom-window.wod5e.actor.sheet .tab[data-tab="experience"] .add-experience,
+.loom-window.wod5e.actor.sheet .tab[data-tab="experience"] .spend-experience {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(0, 0, 0, 0.35)) !important;
+  border: 1px solid var(--rd-line) !important;
+  border-radius: 5px !important;
+}

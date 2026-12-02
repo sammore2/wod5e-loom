@@ -1,4 +1,7 @@
 {{#if item}}
+    {{#if item.imgUrl}}
+        <img class="data-item-icon" src="{{item.imgUrl}}" alt="{{item.name}}" />
+    {{/if}}
     <span class="data-item nowrap{{#if locked}} clickable{{/if}}"{{#if locked}} data-action="itemOpen" data-item-id="{{item.id}}"{{/if}}>
         {{item.name}}
     </span>

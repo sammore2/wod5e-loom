@@ -133,3 +133,19 @@
 .power-description {
   overflow-wrap: break-word;
 }
+
+
+/* ==========================================================================
+   Powers Tree Connectors (inherit splat color cleanly)
+   ========================================================================== */
+.loom-window.wod5e.actor.sheet .powers-display-tree li::before,
+.loom-window.wod5e.actor.sheet .powers-display-tree li::after {
+  background-color: var(--rd-s2) !important;
+  opacity: 0.7;
+}
+
+.loom-window.wod5e.actor.sheet .powers-display-tree .icon.selected {
+  background-color: var(--rd-s2) !important;
+  border-color: var(--rd-s-hi) !important;
+  box-shadow: 0 0 8px var(--rd-glow) !important;
+}

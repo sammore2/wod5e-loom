@@ -152,7 +152,7 @@
 :root {
   --werewolf-color-1: #4e2100;
   --werewolf-color-2: #994101;
-  --werewolf-color-3: var(--werewolf-color-3);
+  --werewolf-color-3: #e97244;
   --pack-group-header: rgba(78, 33, 0, 0.8);
 }
 
@@ -161,4 +161,29 @@
   --xp-gain-icon: url("/marketplace/rulesets/wod5e/assets/icons/sheet/exp-gain.webp");
   --xp-spend-icon: url("/marketplace/rulesets/wod5e/assets/icons/sheet/exp-spend.webp");
   --xp-neutral-icon: url("/marketplace/rulesets/wod5e/assets/icons/sheet/exp-neutral.webp");
+}
+
+
+/* ==========================================================================
+   Mortal Sheet Theme Tokens
+   ========================================================================== */
+.loom-window.wod5e.actor.sheet.mortal {
+  --rd-s1: var(--mortal-color-1, #302d5b);
+  --rd-s2: var(--mortal-color-2, #706ca5);
+  --rd-s-hi: #dbd9ff;
+  --rd-s-deep: #17152e;
+  --rd-glow: rgba(112, 108, 165, 0.34);
+  --rd-soft: rgba(48, 45, 91, 0.28);
+  --rd-line: rgba(126, 134, 196, 0.4);
+  --rd-trim: rgba(126, 134, 196, 0.22);
+  --rd-frame: url("/marketplace/rulesets/wod5e/assets/ui/frames/mortal-portrait-frame.png");
+}
+
+.loom-window.item.sheet.mortal {
+  --rd-s1: var(--mortal-color-1, #302d5b);
+  --rd-s2: var(--mortal-color-2, #706ca5);
+  --rd-s-deep: #17152e;
+  --rd-glow: rgba(112, 108, 165, 0.32);
+  --rd-soft: rgba(48, 45, 91, 0.28);
+  --rd-line: rgba(126, 134, 196, 0.4);
 }

@@ -474,3 +474,41 @@
   background-color: #9b0b00;
   border-color: #330300;
 }
+
+
+/* ==========================================================================
+   Werewolf Sheet Theme Tokens & Wolf Forms Styling
+   ========================================================================== */
+.loom-window.wod5e.actor.sheet.werewolf {
+  --rd-s1: var(--werewolf-color-1, #4e2100);
+  --rd-s2: var(--werewolf-color-3, #e97244);
+  --rd-s-hi: #ffd19e;
+  --rd-s-deep: #291002;
+  --rd-glow: rgba(233, 114, 68, 0.36);
+  --rd-soft: rgba(107, 49, 10, 0.28);
+  --rd-line: rgba(233, 114, 68, 0.44);
+  --rd-trim: rgba(217, 124, 38, 0.24);
+  --rd-frame: url("/marketplace/rulesets/wod5e/assets/ui/frames/werewolf-portrait-frame.png");
+}
+
+.loom-window.item.sheet.werewolf {
+  --rd-s1: var(--werewolf-color-1, #4e2100);
+  --rd-s2: var(--werewolf-color-3, #e97244);
+  --rd-s-deep: #291002;
+  --rd-glow: rgba(233, 114, 68, 0.34);
+  --rd-soft: rgba(107, 49, 10, 0.26);
+  --rd-line: rgba(233, 114, 68, 0.44);
+}
+
+.loom-window.wod5e.actor.sheet.werewolf .tab[data-tab="wolf"] .forms .form {
+  background: linear-gradient(180deg, rgba(14, 12, 16, 0.9), rgba(20, 17, 22, 0.92)) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 7px !important;
+  color: var(--rd-ink) !important;
+}
+
+.loom-window.wod5e.actor.sheet.werewolf .tab[data-tab="wolf"] .forms .form.form-active {
+  background: linear-gradient(180deg, var(--rd-soft), rgba(20, 14, 10, 0.94)) !important;
+  border-color: var(--rd-s2) !important;
+  box-shadow: 0 0 14px var(--rd-glow) !important;
+}
