@@ -133,7 +133,7 @@ export class SPCActorSheet extends LoomHandlebarsMixin(WoDActorBase) {
       data.rage = actorData.rage || { value: 1, max: 5 }
       data.lostTheWolf = (data.rage?.value ?? 1) === 0
       data.activeForm = actorData.activeForm || 'homid'
-      data.forms = actorData.forms || {}
+      data.forms = actor.derivedData?.forms || actorData.forms || {}
     }
 
     if (data.currentActorType === 'spirit') {

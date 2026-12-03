@@ -3,6 +3,16 @@
 All notable changes to this project are documented here.
 Each release tag `vX.Y.Z` publishes the section headed `## [X.Y.Z]` as its release notes.
 
+## [2.1.1]
+
+### Fixed
+- **Checkboxes nas Configurações da ficha:** "Mostrar Disciplinas", "Mostrar Dificuldade Geral", "Mostrar Trunfos", "Mostrar Dons" e "Usar campos de entrada" agora usam ação nativa `toggleSetting`, salvando e re-renderizando a ficha imediatamente.
+- **Ficha SPC:** alinhamento de Dificuldade Geral (`Mais Forte` / `Normal`), painéis escuros esculpidos, lupa alinhada nos poderes, tradução `WOD5E.WTA.Form` ("Forma"), nome dos Dons via `derivedData.gifts`, ícone da forma de Lobisomem e bolinhas de Fúria em linha única.
+- **Wereform Editor:** corrigido crash `Cannot read properties of undefined (reading 'token')`, título `[OBJECT OBJECT]` (colisão de `options.form` com `DEFAULT_OPTIONS.form`), imagem quebrada, abas coladas e seletor de imagem do token migrado para o `FilePickerWindow` nativo do Loom.
+- **Navegador de Compêndio:** corrigido filtro de Disciplinas (e demais tipos com subtipos) que zerava resultados quando entradas leves do compêndio não traziam `.system`.
+- **Fichas de Grupo (Coterie, Alcateia e Célula):** corrigido crash `Cannot read properties of undefined (reading 'split')` ao adicionar Lobisomem em Alcateia, tema escuro e contraste nos cards de membro, tamanho da Forma Ativa (`34×34px`), caixas de Vitalidade/Força de Vontade sem invasão entre colunas e cabeçalho 2×2 uniforme (corrigindo o antigo typo `.portilion`).
+- **Cabeçalho geral:** ajuste automático de fonte (`auto-fit`) para nomes no retrato (grandes em nomes curtos e 1 linha sem corte em nomes longos) e botão `Resistir ao Frenesi` travado em linha única.
+
 ## [2.1.0]
 
 ### Changed

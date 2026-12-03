@@ -1,15 +1,23 @@
 import { generateLocalizedLabel } from '../../../api/generate-localization.js'
 import { _updateToken } from '../scripts/forms.js'
+import { applySystemPatch } from '../../scripts/counters.js'
 const { BaseWindow, LoomHandlebarsMixin } = Loom
 
 export class WereformApplication extends LoomHandlebarsMixin(BaseWindow) {
   constructor(options = {}) {
-    super(options)
-    this.formContext = options
+    const formKey = options.formKey || (typeof options.form === 'string' ? options.form : '')
+    const { form: _ignoredForm, ...restOptions } = options
+    super(restOptions)
+    this.formContext = { actor: options.actor, form: formKey }
   }
 
   get title() {
-    return `Wereform Editor - ${generateLocalizedLabel(this.formContext.form, 'wereform')}`
+    const label =
+      generateLocalizedLabel(this.formContext.form, 'wereform') ||
+      this.document?.derivedData?.forms?.[this.formContext.form]?.displayName ||
+      this.formContext.form ||
+      ''
+    return `Wereform Editor - ${label}`
   }
 
   get document() {
@@ -33,7 +41,27 @@ export class WereformApplication extends LoomHandlebarsMixin(BaseWindow) {
       width: 480,
       height: 400
     },
-    actions: {}
+    actions: {
+      pickFile: async function (event, target) {
+        event.preventDefault()
+        const formKey = this.formContext.form
+        if (!formKey || !this.document) return
+        if (Loom.windowManager?.open && Loom.windows?.FilePickerWindow) {
+          Loom.windowManager.open('file-picker', Loom.windows.FilePickerWindow, {
+            onSelect: async (path) => {
+              const systemData = applySystemPatch(this.document.systemData ?? this.document.system ?? {}, [
+                [['forms', formKey, 'token', 'img'], path]
+              ])
+              await this.document.update({ [`system.forms.${formKey}.token.img`]: path, systemData })
+              if (formKey === this.document.system?.activeForm) {
+                await _updateToken(this.document, formKey)
+              }
+              this.render()
+            }
+          })
+        }
+      }
+    }
   }
 
   static PARTS = {
@@ -92,7 +120,9 @@ export class WereformApplication extends LoomHandlebarsMixin(BaseWindow) {
     data.tabs = this.#getTabs()
 
     // Define the data the template needs
-    data.formData = actorData.forms[data.form]
+    const derivedForm = this?.document?.derivedData?.forms?.[data.form] || {}
+    const savedForm = actorData?.forms?.[data.form] || {}
+    data.formData = { ...derivedForm, ...savedForm }
 
     return data
   }
@@ -124,7 +154,7 @@ export class WereformApplication extends LoomHandlebarsMixin(BaseWindow) {
         context.tab = context.tabs.tokenSettings
 
         // Part-specific data
-        context.formTokenImg = context.formData.token.img
+        context.formTokenImg = context.formData?.token?.img || ''
 
         break
     }

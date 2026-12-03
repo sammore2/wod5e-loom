@@ -2,8 +2,8 @@
     <div class="form-header-image">
         {{#if formData.token.img}}
             <img src="{{formData.token.img}}"/>
-        {{else}}
-            <img src="icons/svg/mystery-man.svg"/>
+        {{else if formData.glyph}}
+            <img src="{{formData.glyph}}"/>
         {{/if}}
     </div>
     <div class="field-header big-header">

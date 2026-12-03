@@ -212,9 +212,11 @@ export const prepareSpcStatsContext = async function (context, actor) {
   // `traits`/`conditions` já vêm computados em `context` — mesmo motivo do comentário
   // em `prepareStatsContext`, não reatribuir a partir de `actor.system` aqui.
 
+  const settings = context.settings || actorData.settings || {}
+
   if (
     context.currentActorType === 'vampire' ||
-    (gamesystem === 'vampire' && context.settings.enableDisciplines === true)
+    (gamesystem === 'vampire' && Boolean(settings.enableDisciplines))
   ) {
     context.showDisciplines = true
     context.disciplines = await prepareDisciplinePowers(derived.disciplines || actorData.disciplines)
@@ -222,7 +224,7 @@ export const prepareSpcStatsContext = async function (context, actor) {
 
   if (
     context.currentActorType === 'hunter' ||
-    (gamesystem === 'hunter' && context.settings.enableEdges === true)
+    (gamesystem === 'hunter' && Boolean(settings.enableEdges))
   ) {
     context.showEdges = true
     context.edges = await prepareEdgePowers(derived.edges || actorData.edges)
@@ -230,10 +232,10 @@ export const prepareSpcStatsContext = async function (context, actor) {
 
   if (
     context.currentActorType === 'werewolf' ||
-    (gamesystem === 'werewolf' && context.settings.enableGifts === true)
+    (gamesystem === 'werewolf' && Boolean(settings.enableGifts))
   ) {
     context.showGifts = true
-    context.gifts = await prepareGiftPowers(actorData.gifts)
+    context.gifts = await prepareGiftPowers(derived.gifts || actorData.gifts)
   }
 
   if (context.currentActorType === 'spirit') {
@@ -254,10 +256,11 @@ export const prepareGroupMembersContext = async function (context, actor) {
   // Part-specific data
   // Push each group member's data to the groupMembers list\
   context.groupMembers = []
-  if (actorData.members) {
+  if (Array.isArray(actorData.members)) {
     actorData.members.forEach((actorID) => {
-      const actor = Loom.fromUuidSync(actorID)
-      if (actor) context.groupMembers.push(actor)
+      if (typeof actorID !== 'string' || !actorID) return
+      const member = Loom.fromUuidSync(actorID)
+      if (member) context.groupMembers.push(member)
     })
   }
 
@@ -278,11 +281,11 @@ export const prepareGroupFeaturesContext = async function (context, actor) {
   // `prepareStatsContext`, não reatribuir a partir de `actor.system` aqui.
   context.tenets = actorHeaders.tenets
   context.enrichedTenets = await Loom.applications.ux.TextEditor.implementation.enrichHTML(
-    actorHeaders.tenets
+    actorHeaders.tenets || ''
   )
-  context.biography = actorData.biography
+  context.biography = actorData.biography || ''
   context.enrichedBiography = await Loom.applications.ux.TextEditor.implementation.enrichHTML(
-    actorData.biography
+    actorData.biography || ''
   )
 
   return context

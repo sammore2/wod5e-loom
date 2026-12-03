@@ -105,8 +105,10 @@
                 </div>
                 <div class="sub-item werewolf-form">
                   <div class="sub-item-name">{{localize "WOD5E.WTA.ActiveForm"}}</div>
-                  {{#with (lookup member.system.forms member.system.activeForm)}}
-                    <img class="werewolf-form-image" src="{{glyph}}" width="40" height="40" title="{{localize label}}"/>
+                  {{#with (lookup member.derivedData.forms member.system.activeForm)}}
+                    {{#if glyph}}
+                      <img class="werewolf-form-image" src="{{glyph}}" width="40" height="40" title="{{#if displayName}}{{displayName}}{{else if label}}{{localize label}}{{/if}}"/>
+                    {{/if}}
                   {{/with}}
                 </div>
               {{/ifeq}}

@@ -241,6 +241,7 @@ export class GroupActorSheet extends LoomHandlebarsMixin(
     const group = target?.getAttribute('data-group') || 'primary'
     this.tabGroups[group] = tab
     this._applyActiveTab()
+    ActorUX._fitCharname(this.element)
   }
 
   _applyActiveTab() {
@@ -260,6 +261,7 @@ export class GroupActorSheet extends LoomHandlebarsMixin(
   async _postRender(context, options) {
     if (typeof super._postRender === 'function') await super._postRender(context, options)
     this._applyActiveTab()
+    ActorUX._fitCharname(this.element)
   }
 
   async _prepareContext() {
@@ -595,6 +597,7 @@ export class GroupActorSheet extends LoomHandlebarsMixin(
 
     // Update the window title (since ActorSheetV2 doesn't do it automatically)
     this.window.title.textContent = this.title
+    ActorUX._fitCharname(html)
 
     // Update the actor background if it's not the default
     const actorBackground = await getActorBackground(this.actor)

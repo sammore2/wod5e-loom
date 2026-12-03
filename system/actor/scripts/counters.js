@@ -57,6 +57,7 @@ export const _onResourceChange = async function (event) {
 
 // Function to help with counter states
 function parseCounterStates(states) {
+  if (typeof states !== 'string' || !states) return {}
   return states.split(',').reduce((obj, state) => {
     const [k, v] = state.split(':')
     obj[k] = v

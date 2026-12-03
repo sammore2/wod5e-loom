@@ -74,7 +74,7 @@ export const _onDeletePower = async function (event, target) {
   const powerType = target.getAttribute('data-type')
   const powerId = target.getAttribute('data-id')
 
-  if (powerType === 'power') {
+  if (powerType === 'power' || powerType === 'discipline') {
     actor.update({ [`system.disciplines.${powerId}.visible`]: false })
   } else if (powerType === 'perk') {
     // O template (`spc-edges.hbs`) manda `data-type="perk"` neste botão (mesmo

@@ -111,14 +111,18 @@ export const filterDocuments = function (documents, types = [], text = '') {
     // just return the item
     if (!typeFilter) return true
 
-    // If we don't have any subtype filters, just return the item
-    if (!typeFilter.subtypes?.length) return true
+    // If we don't have any subtype filters (or all subtypes are enabled), just return the item
+    if (!typeFilter.subtypes?.length || typeFilter.allSubtypesEnabled) return true
 
     // If subtype filters exist but this type has no subtype path, return the item
     if (!typeFilter.subtypePath) return true
 
-    // Grab the subtype value
-    const itemSubtype = Loom.utils.getProperty(item.system, typeFilter.subtypePath)
+    // Grab the subtype value (compendium sources return lightweight rows with `.data`/`.systemData`, not `.system`)
+    const itemData = item.system ?? item.data ?? item.systemData
+    const itemSubtype = itemData ? Loom.utils.getProperty(itemData, typeFilter.subtypePath) : undefined
+
+    // If lightweight compendium entry has no embedded system data at all, don't hide it when type matches
+    if (itemSubtype === undefined) return true
 
     // Match the subtype against the subtype list
     return typeFilter.subtypes.includes(itemSubtype)

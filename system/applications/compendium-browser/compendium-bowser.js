@@ -150,7 +150,8 @@ export class CompendiumBrowserApplication extends LoomHandlebarsMixin(BaseWindow
       .map((type) => ({
         id: type.id,
         subtypePath: type?.subtypePath,
-        subtypes: type?.subtypes.filter((subtype) => subtype.enabled).map((subtype) => subtype.id)
+        subtypes: type?.subtypes.filter((subtype) => subtype.enabled).map((subtype) => subtype.id),
+        allSubtypesEnabled: !type?.subtypes?.length || type.subtypes.every((subtype) => subtype.enabled)
       }))
     data.textFilter = this.filters.text?.string || ''
     // This is weird; normally we don't have to filter an object, but we don't want to pass everything over to

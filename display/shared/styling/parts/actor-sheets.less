@@ -1403,11 +1403,13 @@
 }
 
 .loom-window.wod5e.actor.sheet .actor-header .header-profile .name-field {
-  width: 178px !important;
-  bottom: 14px !important;
+  width: 196px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  bottom: 12px !important;
   z-index: 4;
-  background: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.78) 45%, rgba(0, 0, 0, 0.92) 100%);
-  padding: 4px 6px 2px 6px;
+  background: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.82) 38%, rgba(0, 0, 0, 0.94) 100%);
+  padding: 6px 6px 3px 6px;
   box-sizing: border-box !important;
   overflow: hidden !important;
 }
@@ -1420,18 +1422,22 @@
   white-space: nowrap !important;
   overflow: hidden !important;
   text-overflow: ellipsis !important;
-  font-size: 24px !important;
-  line-height: 1.15 !important;
+  font-size: 30px !important;
+  line-height: 1.12 !important;
   margin: 0 !important;
   text-align: center !important;
+  color: #ffffff !important;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.95) !important;
 }
 
 .loom-window.wod5e.actor.sheet .actor-header .header-profile .name-field input.charname {
-  font-size: 20px !important;
+  font-size: 22px !important;
   width: 100% !important;
   min-width: 0 !important;
-  line-height: 1.2 !important;
+  line-height: 1.18 !important;
   text-align: center !important;
+  color: #ffffff !important;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.95) !important;
 }
 
 /* Header sculpted translucent plaques */
@@ -1543,9 +1549,22 @@
   border: 1px solid rgba(255, 200, 200, 0.28) !important;
   border-radius: 5px !important;
   color: #ffffff !important;
-  padding: 4px 10px !important;
+  padding: 5px 10px !important;
+  min-height: 30px !important;
+  font-size: 12.5px !important;
+  line-height: 1.2 !important;
+  white-space: nowrap !important;
   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.2) !important;
   transition: filter 0.14s ease;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .header-fields-right .field-section > .shared-row {
+  min-width: 0 !important;
+  flex: 1 1 0 !important;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .header-fields-right .field-section > .shared-row:has(button) {
+  flex: 0 0 auto !important;
 }
 
 .loom-window.wod5e.actor.sheet button.vampire-button:hover,

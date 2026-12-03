@@ -184,6 +184,21 @@ export class WoDActorBase extends LoomHandlebarsMixin(
       editSkill: _onEditSkill,
       toggleLock: _onToggleLock,
       toggleLimited: _onToggleLimited,
+      toggleSetting: async function (event, target) {
+        const path = target?.getAttribute?.('data-path')
+        if (!path || !this.actor) return
+        const next = Boolean(target.checked)
+        const systemData = applySystemPatch(this.actor.systemData ?? this.actor.system ?? {}, [[path.split('.'), next]])
+        try {
+          this.actor.systemData = systemData
+        } catch (_) {}
+        await this.actor.update({ [`system.${path}`]: next, systemData })
+        if (typeof this._reloadDocument === 'function') {
+          await this._reloadDocument()
+        } else if (typeof this.rerenderBody === 'function' && this.element?.isConnected) {
+          this.rerenderBody()
+        }
+      },
       toggleCollapse: _onToggleCollapse,
       addExperience: _onAddExperience,
       removeExperience: _onRemoveExperience,
@@ -347,7 +362,7 @@ export class WoDActorBase extends LoomHandlebarsMixin(
       settings: actorData.settings,
 
       hasSkillAttributeData: actorData.hasSkillAttributeData,
-      gamesystem: actorData.gamesystem,
+      gamesystem: actor.derivedData?.gamesystem ?? actorData.gamesystem,
       isOwner: userOwnsActor,
       locked,
       showLegacyXP,
@@ -526,6 +541,8 @@ export class WoDActorBase extends LoomHandlebarsMixin(
     }
 
     // Handle odd quirks with updating special inputs or custom elements
+    if (target?.hasAttribute?.('data-path')) return
+
     if (target && (target.tagName === 'INPUT' || target.tagName === 'PROSE-MIRROR')) {
       let value
 
@@ -672,6 +689,7 @@ export class WoDActorBase extends LoomHandlebarsMixin(
     if (typeof super._postRender === 'function') await super._postRender(context, options)
     this._applyActiveTab()
     this._wireNativeFieldSave()
+    ActorUX._fitCharname(this.element)
   }
 
   // Nativo (não emula o pipeline de submit de formulário legado, que ficava
@@ -749,7 +767,19 @@ export class WoDActorBase extends LoomHandlebarsMixin(
       // ainda pendente.
       const systemData = applySystemPatch(this.actor.systemData, [[path.split('.'), value]])
       this.actor.systemData = systemData
-      this._scheduleActorSave()
+      if (input.type === 'checkbox') {
+        clearTimeout(this._saveDebounceTimer)
+        try {
+          await this.actor.update({ systemData: this.actor.systemData })
+          if (typeof this.rerenderBody === 'function' && this.element?.isConnected) {
+            this.rerenderBody()
+          }
+        } catch (err) {
+          console.error('World of Darkness 5e | Falha ao salvar ficha:', err)
+        }
+      } else {
+        this._scheduleActorSave()
+      }
     })
   }
 
@@ -840,6 +870,7 @@ export class WoDActorBase extends LoomHandlebarsMixin(
     // Keep scroll positions from resetting on sheet update
     ActorUX._restoreScrollPositions(this)
     ActorUX._restoreCollapsibleStates(this)
+    ActorUX._fitCharname(html)
   }
 
   _canDragStart() {

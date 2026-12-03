@@ -259,4 +259,31 @@ export class ActorUX {
 
     return createdItems
   }
+
+  static _fitCharname(root) {
+    if (!root) return
+    const el = root.querySelector('.actor-header .header-profile .name-field .charname')
+    if (!el) return
+    const isInput = el.tagName === 'INPUT'
+    const maxSize = isInput ? 22 : 30
+    const minSize = isInput ? 13 : 16
+    const fit = () => {
+      const avail = el.clientWidth
+      if (!avail) return
+      let size = maxSize
+      el.style.setProperty('font-size', `${size}px`, 'important')
+      while (size > minSize && el.scrollWidth > avail + 1) {
+        size -= 1
+        el.style.setProperty('font-size', `${size}px`, 'important')
+      }
+    }
+    fit()
+    globalThis.document?.fonts?.ready?.then?.(() => {
+      if (el.isConnected) fit()
+    })
+    if (isInput && !el.dataset.fitWired) {
+      el.dataset.fitWired = '1'
+      el.addEventListener('input', fit)
+    }
+  }
 }

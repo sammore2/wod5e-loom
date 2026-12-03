@@ -30,7 +30,7 @@
         <div class="form-group">
             <label for="setting-skill-attribute-inputs">{{localize "WOD5E.ActorSettings.UseInputFieldsForStats" }}</label>
             <div class="form-fields">
-                <input id="setting-skill-attribute-inputs" name="settings.skillAttributeInputs" type="checkbox" data-path="settings.skillAttributeInputs" {{#if settings.skillAttributeInputs}}checked{{/if}}>
+                <input id="setting-skill-attribute-inputs" type="checkbox" data-action="toggleSetting" data-path="settings.skillAttributeInputs" {{#if settings.skillAttributeInputs}}checked{{/if}}>
             </div>
         </div>
     {{/if}}
@@ -39,7 +39,7 @@
         <div class="form-group">
             <label for="setting-general-difficulty">{{localize "WOD5E.ActorSettings.ShowGeneralDifficulty" }}</label>
             <div class="form-fields">
-                <input id="setting-general-difficulty" name="settings.generalDifficultyEnabled" type="checkbox" data-path="settings.generalDifficultyEnabled" {{#if generalDifficultyEnabled}}checked{{/if}}>
+                <input id="setting-general-difficulty" type="checkbox" data-action="toggleSetting" data-path="settings.generalDifficultyEnabled" {{#if generalDifficultyEnabled}}checked{{/if}}>
             </div>
         </div>
     {{/ifeq}}
@@ -49,7 +49,7 @@
             <div class="form-group">
                 <label for="setting-enable-disciplines">{{localize "WOD5E.ActorSettings.ShowDisciplines" }}</label>
                 <div class="form-fields">
-                    <input id="setting-enable-disciplines" name="settings.enableDisciplines" type="checkbox" data-path="settings.enableDisciplines" {{#if enableDisciplines}}checked{{/if}}>
+                    <input id="setting-enable-disciplines" type="checkbox" data-action="toggleSetting" data-path="settings.enableDisciplines" {{#if enableDisciplines}}checked{{/if}}>
                 </div>
             </div>
         {{/ifeq}}
@@ -57,7 +57,7 @@
             <div class="form-group">
                 <label for="setting-enable-edges">{{localize "WOD5E.ActorSettings.ShowEdges" }}</label>
                 <div class="form-fields">
-                    <input id="setting-enable-edges" name="settings.enableEdges" type="checkbox" data-path="settings.enableEdges" {{#if enableEdges}}checked{{/if}}>
+                    <input id="setting-enable-edges" type="checkbox" data-action="toggleSetting" data-path="settings.enableEdges" {{#if enableEdges}}checked{{/if}}>
                 </div>
             </div>
         {{/ifeq}}
@@ -65,7 +65,7 @@
             <div class="form-group">
                 <label for="setting-enable-gifts">{{localize "WOD5E.ActorSettings.ShowGifts" }}</label>
                 <div class="form-fields">
-                    <input id="setting-enable-gifts" name="settings.enableGifts" type="checkbox" data-path="settings.enableGifts" {{#if enableGifts}}checked{{/if}}>
+                    <input id="setting-enable-gifts" type="checkbox" data-action="toggleSetting" data-path="settings.enableGifts" {{#if enableGifts}}checked{{/if}}>
                 </div>
             </div>
         {{/ifeq}}

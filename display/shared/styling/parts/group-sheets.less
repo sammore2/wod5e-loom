@@ -247,12 +247,193 @@
 
 
 /* ==========================================================================
-   Group Member Cards
+   Group Sheet & Member Cards (Coterie, Pack, Cell — Dark Gothic UI)
    ========================================================================== */
+.loom-window.wod5e.actor.sheet.group .loom-window-body > section.tab.active {
+  background: linear-gradient(180deg, #16151b 0%, #111015 100%) !important;
+  color: var(--rd-ink) !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .actor-header .resource {
+  color: #f6efe6 !important;
+  font-weight: 700 !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .actor-header .resource a {
+  color: #cfc7c2 !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .actor-header .resource a:hover {
+  color: #ffffff !important;
+}
+
 .loom-window.wod5e.actor.sheet.group .tab[data-tab="members"] .group-member {
-  background: linear-gradient(180deg, rgba(11, 10, 14, 0.84), rgba(18, 17, 23, 0.9));
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 7px;
-  padding: 10px 12px !important;
-  margin-bottom: 8px;
+  background: linear-gradient(180deg, rgba(11, 10, 14, 0.88), rgba(18, 17, 23, 0.94)) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 7px !important;
+  box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.72), inset 0 0 0 1px var(--rd-trim), 0 6px 16px rgba(0, 0, 0, 0.42) !important;
+  padding: 10px 14px !important;
+  margin-bottom: 10px !important;
+  color: var(--rd-ink) !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .tab[data-tab="members"] .group-member .actor-name {
+  color: #f6efe6 !important;
+  font-weight: 700 !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .tab[data-tab="members"] .group-member .sup-item,
+.loom-window.wod5e.actor.sheet.group .tab[data-tab="members"] .group-member .sup-item.type {
+  color: var(--rd-muted) !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .tab[data-tab="members"] .group-member .sup-item a {
+  color: #cfc7c2 !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .tab[data-tab="members"] .group-member .sup-item a:hover {
+  color: #ffffff !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .tab[data-tab="members"] .group-member .sub-item-name {
+  color: #d8d0ca !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.06em !important;
+  margin-bottom: 4px !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .tab[data-tab="members"] .group-member .werewolf-form {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  flex: 0 0 auto !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .tab[data-tab="members"] .group-member .werewolf-form-image {
+  width: 34px !important;
+  height: 34px !important;
+  max-width: 34px !important;
+  max-height: 34px !important;
+  padding: 3px !important;
+  object-fit: contain !important;
+  border: 1px solid var(--rd-line) !important;
+  border-radius: 5px !important;
+  background: rgba(8, 7, 11, 0.72) !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .actor-header .header-fields,
+.loom-window.wod5e.actor.sheet.group .actor-header .header-fields-right {
+  min-width: 0 !important;
+  flex: 1 1 0 !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .actor-header .coterie-features,
+.loom-window.wod5e.actor.sheet.group .actor-header .pack-features,
+.loom-window.wod5e.actor.sheet.group .actor-header .cell-features {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+  gap: 8px 10px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .actor-header .coterie-features > div,
+.loom-window.wod5e.actor.sheet.group .actor-header .pack-features > div,
+.loom-window.wod5e.actor.sheet.group .actor-header .cell-features > div {
+  min-width: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  align-items: stretch !important;
+  box-sizing: border-box !important;
+  background: linear-gradient(180deg, rgba(22, 20, 28, 0.84) 0%, rgba(12, 11, 16, 0.9) 100%) !important;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 6px !important;
+  padding: 8px 10px !important;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.58), inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .actor-header .coterie-features .field-header,
+.loom-window.wod5e.actor.sheet.group .actor-header .pack-features .field-header,
+.loom-window.wod5e.actor.sheet.group .actor-header .cell-features .field-header {
+  margin: 0 !important;
+  padding: 0 !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .actor-header .coterie-features .resource,
+.loom-window.wod5e.actor.sheet.group .actor-header .pack-features .resource,
+.loom-window.wod5e.actor.sheet.group .actor-header .cell-features .resource {
+  width: 100% !important;
+  min-height: 34px !important;
+  height: 34px !important;
+  margin: 6px 0 0 0 !important;
+  padding: 0 8px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .tab[data-tab="members"] .group-member > .flexrow {
+  align-items: center !important;
+  gap: 14px !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .tab[data-tab="members"] .group-member .actor-image {
+  flex: 0 0 54px !important;
+  width: 54px !important;
+  height: 54px !important;
+  margin-right: 4px !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .tab[data-tab="members"] .group-member .actor-image img {
+  width: 54px !important;
+  height: 54px !important;
+  object-fit: cover !important;
+  border-radius: 6px !important;
+  border: 1px solid var(--rd-line) !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .tab[data-tab="members"] .group-member .member-resources {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto auto !important;
+  align-items: start !important;
+  gap: 10px 18px !important;
+  margin-top: 6px !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .tab[data-tab="members"] .group-member .sub-item {
+  min-width: 0 !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .tab[data-tab="members"] .group-member .resource-counter {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: flex-start !important;
+  gap: 3px !important;
+  margin-bottom: 3px !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .tab[data-tab="members"] .group-member .resource-counter .resource-counter-step {
+  width: 14px !important;
+  height: 14px !important;
+  margin: 0 !important;
+}
+
+.loom-window.wod5e.actor.sheet.group .tab[data-tab="members"] .group-member .resource-value {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  gap: 3px !important;
 }

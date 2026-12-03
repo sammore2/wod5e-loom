@@ -241,7 +241,7 @@ export const _onFormEdit = async function (event, target) {
 
   new WereformApplication({
     actor: this.actor,
-    form
+    formKey: form
   }).render(true)
 }
 
