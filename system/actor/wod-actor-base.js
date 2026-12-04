@@ -889,9 +889,17 @@ export class WoDActorBase extends LoomHandlebarsMixin(
     if ('link' in dataset) return
 
     // Extract the data you need
+    const itemId = dataset.itemId || (typeof dataset.documentUuid === 'string' ? dataset.documentUuid.split('.').pop() : '')
+    const item = itemId ? this.actor?.items?.find?.((i) => String(i?.id) === String(itemId)) : null
     const dragData = {
       type: dataset.type,
-      uuid: dataset.documentUuid
+      uuid: dataset.documentUuid,
+      ...(dataset.type === 'Item' && this.actor?.id && itemId ? {
+        actorId: this.actor.id,
+        itemId,
+        name: item?.name || '',
+        imgUrl: item?.imgUrl || item?.img || ''
+      } : {})
     }
 
     if (!dragData) return

@@ -250,6 +250,8 @@ export const _onItemChat = async function (event, target) {
       }
     }
   })
+
+  Loom.itemUsed?.(actor.id, item.id)
 }
 
 // Delete the item

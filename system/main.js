@@ -8,6 +8,7 @@ import { WoDChatMessage } from './ui/wod-chat-message.js'
 import { _onWillpowerReroll } from './scripts/willpower-reroll.js'
 import { _onAnyReroll } from './scripts/any-reroll.js'
 import { loadHotbarDrop, _onRollItemFromMacro } from './scripts/hotbar-drop.js'
+import { _rollItem } from './actor/scripts/item-roll.js'
 import { AdjustHunger } from '../macros/adjust-hunger.js'
 import { AdjustRage } from '../macros/adjust-rage.js'
 import { WoDSettings } from './ui/wod-settings.js'
@@ -195,7 +196,25 @@ Loom.LoomHooks.once('init', async function () {
       },
       prepareData: wodPrepareData,
       getSheetSchema(actorType) { return null },
-      getItemSheetSchema(itemType) { return null }
+      getItemSheetSchema(itemType) { return null },
+      async useItem(actorId, itemId) {
+        if (!actorId || !itemId) return
+        const actor = Loom.actors?.get?.(actorId)
+          ?? await Loom.api?.get?.(`/actors/${encodeURIComponent(actorId)}?populate=true`).catch(() => null)
+        if (!actor) return
+        const items = Array.isArray(actor.items) ? actor.items : []
+        const item = items.find((i) => i && String(i.id) === String(itemId))
+          ?? await Loom.api?.get?.(`/items/${encodeURIComponent(itemId)}`).catch(() => null)
+        if (!item) return
+        const pool = item.system?.dicepool
+        const hasPool = Array.isArray(pool) ? pool.length > 0 : !!(pool && typeof pool === 'object' && Object.keys(pool).length > 0)
+        if (hasPool) return _rollItem(actor, item)
+        Loom.itemUsed?.(actorId, itemId)
+        await Loom.ChatMessage?.create?.({
+          speaker: Loom.ChatMessage.getSpeaker({ actor }),
+          flags: { wod5e: { name: item.name, img: item.img ?? item.imgUrl ?? '', description: item.system?.description || '' } }
+        }).catch(() => {})
+      }
     })
     if (systemRegistry.setActive) {
       systemRegistry.setActive('wod5e')
