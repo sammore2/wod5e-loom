@@ -1,4 +1,10 @@
 {
+  "CHAT": {
+    "RollBlind": "Tirada Oculta (DJ)",
+    "RollPrivate": "Tirada Privada (DJ)",
+    "RollPublic": "Tirada Pública",
+    "RollSelf": "Tirada Propia"
+  },
   "TYPES": {
     "Actor": {
       "ghoul": "Ghoul",
@@ -32,12 +38,6 @@
       "tribe": "Tribu",
       "weapon": "Arma"
     }
-  },
-  "CHAT": {
-    "RollPublic": "Tirada Pública",
-    "RollPrivate": "Tirada Privada (DJ)",
-    "RollBlind": "Tirada Oculta (DJ)",
-    "RollSelf": "Tirada Propia"
   },
   "WOD5E": {
     "Active": "Activo",
@@ -135,6 +135,7 @@
     "Chat": {
       "_ActorResultsHidden": "",
       "_AddSelectedTokens": "",
+      "_ChatRoll": "",
       "_DifficultyString": "",
       "_HasntRolledYet": "",
       "HasReceivedWillpowerDamage": "{actor} ha recibido {willpowerDamage} de daño a la fuerza de voluntad.",
@@ -157,6 +158,7 @@
       "_ItemType": "",
       "_Label": "",
       "_NoResultsFound": "",
+      "_Results": "",
       "_SidebarLabel": "",
       "_System": ""
     },
@@ -317,6 +319,7 @@
     },
     "Notifications": {
       "CannotModifyResourceString": "Este recurso no puede ser modificado mientras el actor \"{string}\" está bloqueado.",
+      "_MigrationFailed": "",
       "NoActorDefined": "Ningún actor definido",
       "NoSufficientPermission": "No tienes suficientes permisos para modificar el actor \"{string}\".",
       "_NoTokenSelected": "",
@@ -359,6 +362,12 @@
       "_Unnamed": "",
       "_WhatIsRollMenu": "",
       "_WhatIsRollMenuDescription": ""
+    },
+    "RollModes": {
+      "_Blind": "",
+      "_Private": "",
+      "_Public": "",
+      "_Self": ""
     },
     "Settings": {
       "ActorBackgroundOverride": "Fondo de Actor por defecto",
@@ -411,6 +420,10 @@
       "CustomSkills": "Habilidades personalizadas",
       "CustomSkillsHint": "Permite crear habilidades personalizadas.",
       "Default": "Por defecto",
+      "_DiceStyle": "",
+      "_DiceStyleColored": "",
+      "_DiceStyleHint": "",
+      "_DiceStylePlain": "",
       "DisableAutomation": "Deshabilitar automatizaciones",
       "DisableAutomationHint": "Deshabilita todas las automatizaciones sin tener que pulsar todos los siguientes botones.",
       "DisableVampireFont": "Deshabilitar Tipografía de Vampiro Revisada",

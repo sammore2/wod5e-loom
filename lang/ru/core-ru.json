@@ -1,4 +1,10 @@
 {
+  "CHAT": {
+    "_RollBlind": "",
+    "_RollPrivate": "",
+    "_RollPublic": "",
+    "_RollSelf": ""
+  },
   "TYPES": {
     "Actor": {
       "ghoul": "Гуль",
@@ -129,6 +135,7 @@
     "Chat": {
       "_ActorResultsHidden": "",
       "_AddSelectedTokens": "",
+      "_ChatRoll": "",
       "_DifficultyString": "",
       "_HasntRolledYet": "",
       "HasReceivedWillpowerDamage": "{actor} получил(-а) {willpowerDamage} очков стресса.",
@@ -151,6 +158,7 @@
       "_ItemType": "",
       "_Label": "",
       "_NoResultsFound": "",
+      "_Results": "",
       "_SidebarLabel": "",
       "_System": ""
     },
@@ -311,6 +319,7 @@
     },
     "Notifications": {
       "CannotModifyResourceString": "Этот ресурс не может быть изменен, пока лист персонажа \"{string}\" заблокирован.",
+      "_MigrationFailed": "",
       "NoActorDefined": "Персонаж не определенн",
       "NoSufficientPermission": "У вас недостаточно прав для изменения персонажа \"{string}.\"",
       "_NoTokenSelected": "",
@@ -353,6 +362,12 @@
       "_Unnamed": "",
       "_WhatIsRollMenu": "",
       "_WhatIsRollMenuDescription": ""
+    },
+    "RollModes": {
+      "_Blind": "",
+      "_Private": "",
+      "_Public": "",
+      "_Self": ""
     },
     "Settings": {
       "_ActorBackgroundOverride": "",
@@ -405,6 +420,10 @@
       "_CustomSkills": "",
       "_CustomSkillsHint": "",
       "_Default": "",
+      "_DiceStyle": "",
+      "_DiceStyleColored": "",
+      "_DiceStyleHint": "",
+      "_DiceStylePlain": "",
       "_DisableAutomation": "",
       "_DisableAutomationHint": "",
       "_DisableVampireFont": "",

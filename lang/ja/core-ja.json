@@ -1,4 +1,10 @@
 {
+  "CHAT": {
+    "_RollBlind": "",
+    "_RollPrivate": "",
+    "_RollPublic": "",
+    "_RollSelf": ""
+  },
   "TYPES": {
     "Actor": {
       "ghoul": "グール",
@@ -129,6 +135,7 @@
     "Chat": {
       "ActorResultsHidden": "このアクターの結果は非表示です。",
       "AddSelectedTokens": "選択したトークンを追加",
+      "_ChatRoll": "",
       "DifficultyString": "難易度{string}",
       "HasntRolledYet": "はまだ振っていません。",
       "HasReceivedWillpowerDamage": "{actor}は{willpowerDamage}の意志力ダメージを受けました。",
@@ -151,6 +158,7 @@
       "_ItemType": "",
       "_Label": "",
       "_NoResultsFound": "",
+      "_Results": "",
       "_SidebarLabel": "",
       "_System": ""
     },
@@ -311,6 +319,7 @@
     },
     "Notifications": {
       "CannotModifyResourceString": "アクターシート\"{string}\"がロックされている間、このリソースは変更できません。",
+      "_MigrationFailed": "",
       "NoActorDefined": "アクターが定義されていません",
       "NoSufficientPermission": "アクター\"{string}\"を変更する権限がありません。",
       "NoTokenSelected": "判定を処理できません：トークンが選択されていません。",
@@ -353,6 +362,12 @@
       "_Unnamed": "",
       "_WhatIsRollMenu": "",
       "_WhatIsRollMenuDescription": ""
+    },
+    "RollModes": {
+      "_Blind": "",
+      "_Private": "",
+      "_Public": "",
+      "_Self": ""
     },
     "Settings": {
       "ActorBackgroundOverride": "デフォルトのアクター背景",
@@ -405,6 +420,10 @@
       "CustomSkills": "カスタム技能",
       "CustomSkillsHint": "カスタム技能を作成できます。",
       "Default": "デフォルト",
+      "_DiceStyle": "",
+      "_DiceStyleColored": "",
+      "_DiceStyleHint": "",
+      "_DiceStylePlain": "",
       "DisableAutomation": "すべての自動化を無効化",
       "DisableAutomationHint": "個別にボタンを押す必要なく、すべての自動化を一括で無効にします。",
       "DisableVampireFont": "ヴァンパイア・リバイズド・フォントを無効化",

@@ -1,4 +1,10 @@
 {
+  "CHAT": {
+    "_RollBlind": "",
+    "_RollPrivate": "",
+    "_RollPublic": "",
+    "_RollSelf": ""
+  },
   "TYPES": {
     "Actor": {
       "ghoul": "Гуль",
@@ -129,6 +135,7 @@
     "Chat": {
       "_ActorResultsHidden": "",
       "_AddSelectedTokens": "",
+      "_ChatRoll": "",
       "_DifficultyString": "",
       "_HasntRolledYet": "",
       "HasReceivedWillpowerDamage": "{actor} отримав {willpowerDamage} ушкодження Сили Волі.",
@@ -151,6 +158,7 @@
       "_ItemType": "",
       "_Label": "",
       "_NoResultsFound": "",
+      "_Results": "",
       "_SidebarLabel": "",
       "_System": ""
     },
@@ -311,6 +319,7 @@
     },
     "Notifications": {
       "CannotModifyResourceString": "Цей ресурс не можна змінити, поки аркуш персонажа \"{string}\" заблоковано.",
+      "_MigrationFailed": "",
       "NoActorDefined": "Персонажа не визначено",
       "NoSufficientPermission": "У вас недостатньо прав для зміни персонажа \"{string}.\"",
       "_NoTokenSelected": "",
@@ -353,6 +362,12 @@
       "_Unnamed": "",
       "_WhatIsRollMenu": "",
       "_WhatIsRollMenuDescription": ""
+    },
+    "RollModes": {
+      "_Blind": "",
+      "_Private": "",
+      "_Public": "",
+      "_Self": ""
     },
     "Settings": {
       "ActorBackgroundOverride": "Фон Персонажа за Замовчуванням",
@@ -405,6 +420,10 @@
       "CustomSkills": "Користувацькі Навички",
       "CustomSkillsHint": "Дозволяє створювати користувацькі навички.",
       "Default": "За замовчуванням",
+      "_DiceStyle": "",
+      "_DiceStyleColored": "",
+      "_DiceStyleHint": "",
+      "_DiceStylePlain": "",
       "DisableAutomation": "Вимкнути всю автоматизацію",
       "DisableAutomationHint": "Вимикає всю автоматизацію без необхідності натискати всі кнопки нижче.",
       "DisableVampireFont": "Вимкнути шрифт Vampire Revised",

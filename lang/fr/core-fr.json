@@ -1,4 +1,10 @@
 {
+  "CHAT": {
+    "RollBlind": "Jet Caché (MJ)",
+    "RollPrivate": "Jet Privé (MJ)",
+    "RollPublic": "Jet Public",
+    "RollSelf": "Jet pour Soi"
+  },
   "TYPES": {
     "Actor": {
       "ghoul": "Goule",
@@ -32,12 +38,6 @@
       "tribe": "Tribu",
       "weapon": "Arme"
     }
-  },
-  "CHAT": {
-    "RollPublic": "Jet Public",
-    "RollPrivate": "Jet Privé (MJ)",
-    "RollBlind": "Jet Caché (MJ)",
-    "RollSelf": "Jet pour Soi"
   },
   "WOD5E": {
     "Active": "Active",
@@ -135,6 +135,7 @@
     "Chat": {
       "_ActorResultsHidden": "",
       "_AddSelectedTokens": "",
+      "_ChatRoll": "",
       "_DifficultyString": "",
       "_HasntRolledYet": "",
       "HasReceivedWillpowerDamage": "{actor} a reçu {willpowerDamage} dégâts de volonté.",
@@ -157,6 +158,7 @@
       "_ItemType": "",
       "_Label": "",
       "_NoResultsFound": "",
+      "_Results": "",
       "_SidebarLabel": "",
       "_System": ""
     },
@@ -317,6 +319,7 @@
     },
     "Notifications": {
       "CannotModifyResourceString": "Cette ressource ne peut pas être modifiée tant que la fiche du personnage « {string} » est verrouillée.",
+      "_MigrationFailed": "",
       "NoActorDefined": "Aucun personnage défini",
       "NoSufficientPermission": "Vous n'avez pas suffisamment de permissions pour modifier ce personnage",
       "_NoTokenSelected": "",
@@ -359,6 +362,12 @@
       "_Unnamed": "",
       "_WhatIsRollMenu": "",
       "_WhatIsRollMenuDescription": ""
+    },
+    "RollModes": {
+      "_Blind": "",
+      "_Private": "",
+      "_Public": "",
+      "_Self": ""
     },
     "Settings": {
       "ActorBackgroundOverride": "Arrière plan personnage par défaut",
@@ -411,6 +420,10 @@
       "CustomSkills": "Compétences perso.",
       "CustomSkillsHint": "Permet la création de Compétences personnalisées",
       "Default": "Défaut",
+      "_DiceStyle": "",
+      "_DiceStyleColored": "",
+      "_DiceStyleHint": "",
+      "_DiceStylePlain": "",
       "DisableAutomation": "Désactiver l'automatisation générale",
       "DisableAutomationHint": "Désactive toutes les automatisations sans qu'il soit nécessaire d'appuyer individuellement sur tous les boutons ci-dessous.",
       "DisableVampireFont": "Désactiver la police d'écriture Vampire Revised",

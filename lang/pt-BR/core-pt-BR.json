@@ -1,4 +1,10 @@
 {
+  "CHAT": {
+    "RollBlind": "Rolagem Oculta (Narrador)",
+    "RollPrivate": "Rolagem Privada (Narrador)",
+    "RollPublic": "Rolagem Pública",
+    "RollSelf": "Rolagem Própria"
+  },
   "TYPES": {
     "Actor": {
       "ghoul": "Carniçal",
@@ -32,12 +38,6 @@
       "tribe": "Tribo",
       "weapon": "Arma"
     }
-  },
-  "CHAT": {
-    "RollPublic": "Rolagem Pública",
-    "RollPrivate": "Rolagem Privada (Narrador)",
-    "RollBlind": "Rolagem Oculta (Narrador)",
-    "RollSelf": "Rolagem Própria"
   },
   "WOD5E": {
     "Active": "Ativo",
@@ -135,13 +135,13 @@
     "Chat": {
       "ActorResultsHidden": "Os resultados deste ator estão ocultos.",
       "AddSelectedTokens": "Adicionar Tokens Selecionados",
+      "ChatRoll": "Rolagem",
       "DifficultyString": "Dificuldade {string}",
       "HasntRolledYet": "Ainda não rolou.",
       "HasReceivedWillpowerDamage": "{actor} recebeu {willpowerDamage} de dano na Força de Vontade.",
       "Reroll": "Rerrolar",
       "Rerolled": "Rerrolado",
       "Rolling": "Rolando",
-      "ChatRoll": "Rolagem",
       "RollingWillpower": "Rolando Força de Vontade",
       "RollWillpower": "Rolar Teste de Força de Vontade",
       "SelectTokensHint": "Selecione os tokens que você deseja que rolem este teste, ou permita que os jogadores se adicionem a esta mensagem.",
@@ -364,9 +364,9 @@
       "WhatIsRollMenuDescription": "O Menu de Rolagem é uma aplicação onde você pode gerenciar todas as rolagens que não pertencem a um ator ou que exigem mais controle sobre os dados do que as fichas de ator oferecem. Isso inclui pedir aos jogadores rolagens específicas, construir rolagens estendidas e salvar rolagens personalizadas usadas entre atores."
     },
     "RollModes": {
-      "Public": "Rolagem Pública",
-      "Private": "Rolagem Privada (Narrador)",
       "Blind": "Rolagem Oculta (Narrador)",
+      "Private": "Rolagem Privada (Narrador)",
+      "Public": "Rolagem Pública",
       "Self": "Rolagem Própria"
     },
     "Settings": {
@@ -420,6 +420,10 @@
       "CustomSkills": "Habilidades Personalizadas",
       "CustomSkillsHint": "Permite a criação de habilidades personalizadas.",
       "Default": "Padrão",
+      "DiceStyle": "Estilo dos dados",
+      "DiceStyleColored": "Coloridos",
+      "DiceStyleHint": "Símbolos dos dados de fome e desespero nos dados 3D.",
+      "DiceStylePlain": "Simples",
       "DisableAutomation": "Desabilitar Automação",
       "DisableAutomationHint": "Desabilita toda a automação sem precisar pressionar individualmente todos os botões abaixo.",
       "DisableVampireFont": "Desabilitar Fonte de Vampiro",
@@ -445,10 +449,6 @@
       "Rename": "Renomear",
       "SaveChanges": "Salvar Alterações",
       "SkillType": "Tipo de Habilidade",
-      "DiceStyle": "Estilo dos dados",
-      "DiceStyleHint": "Símbolos dos dados de fome e desespero nos dados 3D.",
-      "DiceStylePlain": "Simples",
-      "DiceStyleColored": "Coloridos",
       "SortDefAlphabetically": "Ordenar Definições Alfabeticamente",
       "SortDefAlphabeticallyHint": "Determine quais aspectos do sistema serão ordenados. Por padrão, tudo, exceto os atributos, será classificado em ordem alfabética.",
       "SpendXpIconOverride": "Substituir Ícone de Gasto de XP",
@@ -521,7 +521,6 @@
       "Features": "Vantagens",
       "IsNotVisible": "Este campo não é visível publicamente.",
       "IsVisible": "Este campo é visível publicamente.",
-      "Macro": "Macro",
       "Members": "Membros",
       "Notes": "Notas",
       "Other": "Outro",
@@ -530,7 +529,8 @@
       "Settings": "Configurações",
       "Stats": "Características",
       "StorytellerNotes": "Notas do Narrador",
-      "TokenSettings": "Configurações do Token"
+      "TokenSettings": "Configurações do Token",
+      "Macro": "Macro"
     }
   }
 }

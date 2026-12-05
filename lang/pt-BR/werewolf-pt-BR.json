@@ -93,7 +93,6 @@
       "Power": "Poder",
       "Ragabash": "Ragabash",
       "Rage": "Fúria",
-      "RageButton": "Fúria",
       "RageCheck": "Checagem de Fúria",
       "RageChecks": "Checagens de Fúria",
       "RageCost": "Custo de Fúria",
@@ -101,9 +100,8 @@
       "RageFailure": "Resultado Brutal",
       "RedTalon": "Garras Vermelhas",
       "_RemoveAuspice": "",
-      "_RemoveTribe": "",
-      "RemoveGift": "Remover Dom",
       "RemoveGuidingSpirit": "Remover Espírito Guia",
+      "_RemoveTribe": "",
       "Renown": "Renome",
       "Rite": "Ritual",
       "Rites": "Rituais",
@@ -126,7 +124,9 @@
       "WerewolfDice": "Dados de Lobisomem",
       "WillpowerCost": "Custo de Força de Vontade",
       "Wisdom": "Sabedoria",
-      "Wolf": "Lobo"
+      "Wolf": "Lobo",
+      "RageButton": "Fúria",
+      "RemoveGift": "Remover Dom"
     }
   }
 }

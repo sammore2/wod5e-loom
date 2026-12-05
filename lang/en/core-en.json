@@ -1,4 +1,10 @@
 {
+  "CHAT": {
+    "RollBlind": "Blind GM Roll",
+    "RollPrivate": "Private GM Roll",
+    "RollPublic": "Public Roll",
+    "RollSelf": "Self Roll"
+  },
   "TYPES": {
     "Actor": {
       "ghoul": "Ghoul",
@@ -32,12 +38,6 @@
       "tribe": "Tribe",
       "weapon": "Weapon"
     }
-  },
-  "CHAT": {
-    "RollPublic": "Public Roll",
-    "RollPrivate": "Private GM Roll",
-    "RollBlind": "Blind GM Roll",
-    "RollSelf": "Self Roll"
   },
   "WOD5E": {
     "Active": "Active",
@@ -135,13 +135,13 @@
     "Chat": {
       "ActorResultsHidden": "This actor's results are hidden.",
       "AddSelectedTokens": "Add Selected Tokens",
+      "ChatRoll": "Roll",
       "DifficultyString": "Difficulty {string}",
       "HasntRolledYet": "hasn't rolled yet.",
       "HasReceivedWillpowerDamage": "{actor} has received {willpowerDamage} willpower damage.",
       "Reroll": "Reroll",
       "Rerolled": "Rerolled",
       "Rolling": "Rolling",
-      "ChatRoll": "Roll",
       "RollingWillpower": "Rolling Willpower",
       "RollWillpower": "Roll Willpower Check",
       "SelectTokensHint": "Select the tokens you wish to have roll this test, or have the players add themselves to this message.",
@@ -364,9 +364,9 @@
       "WhatIsRollMenuDescription": "The Roll Menu is an application where you can handle all non-actor rolls or rolls that require greater control over the data than what the actor sheets provide. This includes prompting players for specific rolls, constructing extended rolls, and saving custom rolls used across actors."
     },
     "RollModes": {
-      "Public": "Public Roll",
-      "Private": "Private GM Roll",
       "Blind": "Blind GM Roll",
+      "Private": "Private GM Roll",
+      "Public": "Public Roll",
       "Self": "Self Roll"
     },
     "Settings": {
@@ -420,6 +420,10 @@
       "CustomSkills": "Custom Skills",
       "CustomSkillsHint": "Allows for the creation of custom skills.",
       "Default": "Default",
+      "DiceStyle": "Dice Style",
+      "DiceStyleColored": "Colored",
+      "DiceStyleHint": "Symbols on the hunger and desperation dice in the 3D dice.",
+      "DiceStylePlain": "Plain",
       "DisableAutomation": "Disable All Automation",
       "DisableAutomationHint": "Disables all automation without having to individually press all the below buttons.",
       "DisableVampireFont": "Disable Vampire Revised Font",
@@ -445,10 +449,6 @@
       "Rename": "Rename",
       "SaveChanges": "Save Changes",
       "SkillType": "Skill Type",
-      "DiceStyle": "Dice Style",
-      "DiceStyleHint": "Symbols on the hunger and desperation dice in the 3D dice.",
-      "DiceStylePlain": "Plain",
-      "DiceStyleColored": "Colored",
       "SortDefAlphabetically": "Alphabetical Sorting",
       "SortDefAlphabeticallyHint": "Determine which aspects of the system are sorted. By default, everything except attributes will be sorted alphabetically.",
       "SpendXpIconOverride": "Spent XP Icon",
