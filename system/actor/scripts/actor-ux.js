@@ -180,7 +180,8 @@ export class ActorUX {
     }
 
     // Handle item sorting within the same Actor
-    if (actor.uuid === item.parent?.uuid) return _onSortItem(event, actor, itemData)
+    // Both sides must be known: a compendium item has no parent, and a sheet actor without uuid would match it.
+    if (item.parent?.uuid && actor.uuid === item.parent.uuid) return _onSortItem(event, actor, itemData)
 
     // Create the owned item
     return this._onDropItemCreate(actor, itemData)

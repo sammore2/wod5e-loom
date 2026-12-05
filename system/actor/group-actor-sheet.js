@@ -590,8 +590,13 @@ export class GroupActorSheet extends LoomHandlebarsMixin(
       this._personalNotesSaveWired = true
       html.addEventListener('change', async (event) => {
         const input = event.target
-        if (input?.getAttribute?.('data-path') !== 'personalNotes') return
-        await saveActorPersonalNotes(this.actor, input.value)
+        const path = input?.getAttribute?.('data-path')
+        if (path === 'personalNotes') return saveActorPersonalNotes(this.actor, input.value)
+        // Rich-text fields carry only data-path (no name), so the form submit never sees them.
+        if (path && input.tagName === 'PROSE-MIRROR' && input.isConnected) {
+          const systemData = applySystemPatch(this.actor.systemData, [[path.split('.'), input.value]])
+          await this.actor.update({ systemData })
+        }
       })
     }
 

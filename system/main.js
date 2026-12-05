@@ -545,6 +545,13 @@ Loom.LoomHooks.on('renderWindow', (app, html) => {
   }
 });
 
+// Dark styles key off body.theme-dark: set it as soon as the system loads and follow theme switches,
+// instead of waiting for a character sheet to render (other sheets painted light until then).
+const syncDarkTheme = () =>
+  document.body.classList.toggle('theme-dark', document.documentElement.getAttribute('data-theme') === 'dark')
+syncDarkTheme()
+new MutationObserver(syncDarkTheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] })
+
 // LoomVTT Fix: Wrap WoDActorBase _onRender
 const _originalOnRender = WoDActorBase.prototype._onRender;
 WoDActorBase.prototype._onRender = async function(context, options) {
@@ -557,11 +564,6 @@ WoDActorBase.prototype._onRender = async function(context, options) {
   }
 
   try {
-    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-    if (isDark && !document.body.classList.contains('theme-dark')) {
-      document.body.classList.add('theme-dark');
-    }
-
     if (this.actor && this.actor.type) {
       document.body.classList.add(`wod-${this.actor.type}-theme`);
     }

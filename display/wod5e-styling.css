@@ -6949,6 +6949,20 @@ prose-mirror .editor-menu button::before {
   border: 1px solid rgba(255, 255, 255, 0.2) !important;
   border-radius: 50% !important;
   opacity: 0.7;
+  /* Mark it as the "clear all" control, otherwise it reads as just another empty dot. */
+  position: relative;
+}
+.loom-window.wod5e.actor.sheet .resource-value .resource-value-empty::before {
+  content: '\00d7';
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.75);
+  pointer-events: none;
 }
 /* ==========================================================================
    SPC Sheet — Header Difficulty Alignment & Sculpted Dark Panels

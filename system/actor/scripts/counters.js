@@ -94,6 +94,9 @@ function _applyPathToClone(source, path, value) {
 const _pendingActorUpdates = new Map()
 
 export function queueActorFieldUpdate(actor, fields, value) {
+  // Dots on an owned item (data-name="items.<id>") belong to the item, not to the actor's systemData.
+  if (fields.length === 2 && fields[0] === 'items') return _assignToActorField(fields, value, actor)
+
   const path = fields[0] === 'system' ? fields.slice(1) : fields
 
   // Optimistically update in-memory systemData so synchronous reads and dynamic getter actor.system see new state
