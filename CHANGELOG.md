@@ -3,6 +3,18 @@
 All notable changes to this project are documented here.
 Each release tag `vX.Y.Z` publishes the section headed `## [X.Y.Z]` as its release notes.
 
+## [2.1.2]
+
+### Fixed
+- **Pontos de itens (antecedentes, méritos, defeitos):** clicar nas bolinhas agora salva no próprio item; antes o valor ia para a ficha do ator e sumia ao reabrir (fichas de personagem e de grupo).
+- **Ficha de Grupo — itens do compêndio:** arrastar um antecedente do compêndio para a ficha de grupo agora cria o item; antes o drop era tratado como reordenação e nada acontecia.
+- **Ficha de Grupo — textos:** Princípios da Crônica e História agora são salvos ao editar.
+- **Tema escuro ao abrir fichas:** o tema escuro é aplicado assim que o sistema carrega; antes a ficha de grupo (e qualquer ficha aberta antes de uma de personagem) aparecia com caixas brancas até abrir uma ficha de personagem.
+- **Botão de zerar bolinhas:** a primeira bolinha agora mostra um "×", deixando claro que ela zera o contador.
+
+### Changed
+- **Traduções:** chaves que faltavam nos idiomas de, es, fr, it, ja, pl, ru e uk foram completadas a partir do modelo.
+
 ## [2.1.1]
 
 ### Fixed
