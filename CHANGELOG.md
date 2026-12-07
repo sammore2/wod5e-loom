@@ -3,6 +3,11 @@
 All notable changes to this project are documented here.
 Each release tag `vX.Y.Z` publishes the section headed `## [X.Y.Z]` as its release notes.
 
+## [2.1.3]
+
+### Fixed
+- **Ficha de personagem — barra de rolagem:** a área rolável da ficha agora mostra uma barra de rolagem fina no tema da ficha (cor de cada linhagem); antes ela ficava escondida e só dava para rolar com a roda do mouse.
+
 ## [2.1.2]
 
 ### Fixed
