@@ -3,6 +3,11 @@
 All notable changes to this project are documented here.
 Each release tag `vX.Y.Z` publishes the section headed `## [X.Y.Z]` as its release notes.
 
+## [2.1.4]
+
+### Changed
+- **Vitalidade e Força de Vontade nos quadros:** o sistema declara as duas trilhas como trilhas de dano (dano superficial vale metade, agravado vale inteiro, sobre o número de caixas). Os quadros de unidade do Loom mostram a vida e a força de vontade restantes a partir delas, em vez de um valor guardado que podia ficar desatualizado.
+
 ## [2.1.3]
 
 ### Fixed

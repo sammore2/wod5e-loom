@@ -195,6 +195,11 @@ Loom.LoomHooks.once('init', async function () {
         return { gamesystem: type }
       },
       prepareData: wodPrepareData,
+      // Health and willpower are damage tracks: superficial damage counts half, aggravated counts full.
+      damageTracks: {
+        health: { superficial: 0.5, aggravated: 1 },
+        willpower: { superficial: 0.5, aggravated: 1 }
+      },
       getSheetSchema(actorType) { return null },
       getItemSheetSchema(itemType) { return null },
       async useItem(actorId, itemId) {
