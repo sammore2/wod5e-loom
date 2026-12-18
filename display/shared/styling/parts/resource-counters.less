@@ -1,0 +1,200 @@
+/*__WOD5E_ORDER_00761__*/
+.resource-value {
+  align-self: flex-end;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+/*__WOD5E_ORDER_00762__*/
+.resource-value .resource-value-step {
+  height: 14px;
+  width: 14px;
+  display: inline-block;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/*__WOD5E_ORDER_00763__*/
+.resource-value-static .resource-value-static-step {
+  height: 14px;
+  width: 14px;
+  display: inline-block;
+  border-radius: 50%;
+}
+
+/*__WOD5E_ORDER_00764__*/
+.resource-value .resource-value-empty {
+  height: 14px;
+  width: 14px;
+  display: inline-block;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/*__WOD5E_ORDER_00765__*/
+.resource-counter .resource-counter-step {
+  height: 14px;
+  width: 14px;
+  display: inline-block;
+  cursor: pointer;
+}
+
+/*__WOD5E_ORDER_00766__*/
+.flex-group-center:not(.flexrow) .resource-value,
+.flex-group-center:not(.flexrow) .resource-counter {
+  margin-top: 5px;
+}
+
+/*__WOD5E_ORDER_00767__*/
+.cell-resource-counter .cell-resource-counter-step {
+  height: 14px;
+  width: 14px;
+  display: inline-block;
+  cursor: pointer;
+}
+
+/*__WOD5E_ORDER_00768__*/
+.flex-group-center:not(.flexrow) .resource-value,
+.flex-group-center:not(.flexrow) .cell-resource-counter {
+  margin-top: 5px;
+}
+
+/*__WOD5E_ORDER_00769__*/
+.tab[data-tab="disciplines"] .resource-value,
+.tab[data-tab="edges"] .resource-value {
+  margin-top: 2px;
+  text-align: center;
+}
+
+/*__WOD5E_ORDER_00770__*/
+.tab[data-tab="features"] .dot-tracker,
+.actor.sheet .item-list .dot-tracker {
+  display: flex !important;
+  align-items: center !important;
+  margin-left: auto !important;
+  flex: 0 0 auto !important;
+  white-space: nowrap !important;
+}
+
+/*__WOD5E_ORDER_00771__*/
+.tab[data-tab="features"] .resource-value,
+.tab[data-tab="features"] .resource-value-static,
+.actor.sheet .item-list .resource-value,
+.actor.sheet .item-list .resource-value-static {
+  display: inline-flex !important;
+  align-items: center !important;
+  align-self: center !important;
+  margin: 0 !important;
+  white-space: nowrap !important;
+  vertical-align: middle !important;
+}
+
+/*__WOD5E_ORDER_00772__*/
+.actor.sheet .resource-value-empty {
+  margin-left: -16px;
+}
+
+/*__WOD5E_ORDER_00773__*/
+.tab[data-tab="features"] .resource-value-empty,
+.actor.sheet .item-list .resource-value-empty,
+.actor.sheet .item-list .dot-tracker .resource-value-empty,
+.dot-tracker .resource-value-empty {
+  margin-left: 0 !important;
+  margin-right: 4px !important;
+  display: inline-block !important;
+  vertical-align: middle !important;
+}
+
+/*__WOD5E_ORDER_00774__*/
+.tab[data-tab="features"] .resource-value-step,
+.actor.sheet .item-list .resource-value-step,
+.actor.sheet .item-list .dot-tracker .resource-value-step,
+.dot-tracker .resource-value-step {
+  display: inline-block !important;
+  vertical-align: middle !important;
+  margin: 0 1px !important;
+}
+
+
+/* ==========================================================================
+   Tactile 17px Beveled Squares & 3D Glossy Splat Dots
+   ========================================================================== */
+.loom-window.wod5e.actor.sheet .resource-counter .resource-counter-step,
+.loom-window.wod5e.actor.sheet .cell-resource-counter .cell-resource-counter-step {
+  width: 17px !important;
+  height: 17px !important;
+  border-radius: 2.5px !important;
+  border: 1px solid rgba(255, 255, 255, 0.24) !important;
+  background: linear-gradient(180deg, #26252f 0%, #131218 100%) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 -2px 3px rgba(0, 0, 0, 0.85),
+    0 1px 3px rgba(0, 0, 0, 0.6) !important;
+  transition: border-color 0.12s ease, transform 0.1s ease;
+}
+
+.loom-window.wod5e.actor.sheet .resource-counter .resource-counter-step:hover {
+  border-color: var(--rd-s2) !important;
+}
+
+.loom-window.wod5e.actor.sheet .resource-counter .resource-counter-step[data-state="/"],
+.loom-window.wod5e.actor.sheet .cell-resource-counter .cell-resource-counter-step[data-state="/"] {
+  border-color: rgba(255, 255, 255, 0.5) !important;
+  background:
+    linear-gradient(135deg, transparent 42%, #efe9e3 44%, #efe9e3 56%, transparent 58%),
+    linear-gradient(180deg, #2d2b35 0%, #17161d 100%) !important;
+}
+
+.loom-window.wod5e.actor.sheet .resource-counter .resource-counter-step[data-state="x"],
+.loom-window.wod5e.actor.sheet .cell-resource-counter .cell-resource-counter-step[data-state="x"] {
+  border-color: var(--rd-s2) !important;
+  background:
+    linear-gradient(45deg, transparent 41%, var(--rd-s2) 43%, var(--rd-s2) 57%, transparent 59%),
+    linear-gradient(135deg, transparent 41%, var(--rd-s2) 43%, var(--rd-s2) 57%, transparent 59%),
+    linear-gradient(180deg, #321518 0%, #19090b 100%) !important;
+  box-shadow: inset 0 0 6px var(--rd-glow), 0 0 5px var(--rd-glow) !important;
+}
+
+.loom-window.wod5e.actor.sheet .resource-counter .resource-counter-step[data-state="-"] {
+  background: linear-gradient(180deg, var(--rd-s2), var(--rd-s1)) !important;
+  border-color: var(--rd-line) !important;
+}
+
+.loom-window.wod5e.actor.sheet .resource-value .resource-value-step,
+.loom-window.wod5e.actor.sheet .resource-value-static .resource-value-static-step {
+  width: 14px !important;
+  height: 14px !important;
+  border-radius: 50% !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  background: radial-gradient(circle at 50% 60%, #1c1b23 0%, #09080c 100%) !important;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.92), 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+  transition: transform 0.12s ease, box-shadow 0.14s ease;
+}
+
+.loom-window.wod5e.actor.sheet .resource-value .resource-value-step.active,
+.loom-window.wod5e.actor.sheet .resource-value-static .resource-value-static-step.active {
+  border-color: rgba(255, 210, 210, 0.34) !important;
+  background: radial-gradient(circle at 32% 28%, var(--rd-s-hi) 0%, var(--rd-s2) 35%, var(--rd-s1) 70%, var(--rd-s-deep) 100%) !important;
+  box-shadow: 0 0 8px var(--rd-glow), inset 0 -2px 3px rgba(0, 0, 0, 0.55), 0 1px 2px rgba(0, 0, 0, 0.7) !important;
+}
+
+.loom-window.wod5e.actor.sheet .resource-value .resource-value-empty {
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  border-radius: 50% !important;
+  opacity: 0.7;
+  /* Mark it as the "clear all" control, otherwise it reads as just another empty dot. */
+  position: relative;
+}
+
+.loom-window.wod5e.actor.sheet .resource-value .resource-value-empty::before {
+  content: '\00d7';
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.75);
+  pointer-events: none;
+}

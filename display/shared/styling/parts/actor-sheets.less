@@ -1,0 +1,1711 @@
+/*__WOD5E_ORDER_00409__*/
+.sheet .tab[data-tab="details"] prose-mirror,
+.sheet .tab[data-tab="patronSpirit"] prose-mirror {
+  max-height: 150px;
+}
+
+/*__WOD5E_ORDER_00417__*/
+.sheet.spc .balance-trackers .wolf-resource {
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
+/*__WOD5E_ORDER_00428__*/
+.actor.sheet {
+  position: fixed;
+  overflow: hidden;
+  border-radius: 0;
+  /* Input and resource fields */
+  /* Limited Sheet */
+  /* Actor Header */
+  /* Experience Tab */
+  /* Features tab */
+  /* Equipment Tab */
+  /* Biography Tab */
+  /* Notes Tab */
+  /* Limited View Toggle Button */
+  /* Power Descriptions */
+  /* Sheet Banner */
+  /* Sheet tabs */
+  /* Basic Item List Layout */
+  /* Apply these to all "items," even ones not in "item-list"s */
+  /* For things like conditions which don't fall under an item-header */
+  /* General Resources */
+  /* Statistics Page */
+}
+
+/*__WOD5E_ORDER_00429__*/
+.actor.sheet .align-center {
+  justify-content: center;
+}
+
+/*__WOD5E_ORDER_00430__*/
+.actor.sheet .loom-window-body {
+  padding: 0;
+  padding-bottom: 20px;
+}
+
+/*__WOD5E_ORDER_00431__*/
+.actor.sheet .loom-window-body .actor-header {
+  margin-left: 0 !important;
+  width: 100% !important;
+}
+.actor.sheet .loom-window-body .tab {
+  margin-left: 0 !important;
+  padding: 0 15px;
+}
+
+/*__WOD5E_ORDER_00432__*/
+.actor.sheet .loom-window-body section.tab {
+  overflow-y: auto;
+  align-items: flex-start;
+  height: 100%;
+  padding-bottom: 50px !important;
+  box-sizing: border-box !important;
+}
+
+/*__WOD5E_ORDER_00433__*/
+.actor.sheet prose-mirror {
+  min-width: 100%;
+  min-height: 160px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  resize: vertical;
+}
+
+/*__WOD5E_ORDER_00434__*/
+.actor.sheet prose-mirror .editor-content {
+  max-width: 100%;
+}
+
+/*__WOD5E_ORDER_00435__*/
+.actor.sheet input,
+.actor.sheet .resource {
+  display: flex;
+}
+
+/*__WOD5E_ORDER_00436__*/
+.actor.sheet .resource {
+  padding: 5px;
+  position: relative;
+  place-content: center;
+  min-height: 38px;
+}
+
+/*__WOD5E_ORDER_00450__*/
+.actor.sheet .actor-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: center;
+  flex-grow: 0;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 34px 15px 6px 15px !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  margin-left: 0 !important;
+  border-radius: 6px 6px 0 0;
+}
+
+/*__WOD5E_ORDER_00452__*/
+.actor.sheet .header-fields-right .shared-row input,
+.actor.sheet .header-fields-right .shared-row .resource,
+.loom-window .actor.sheet .header-fields-right .shared-row input,
+.loom-window .actor.sheet .header-fields-right .shared-row .resource {
+  margin: 0 !important;
+  margin-bottom: 5px !important;
+  height: 32px !important;
+  min-height: 32px !important;
+  max-height: 32px !important;
+  box-sizing: border-box !important;
+  border-radius: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  padding: 4px 8px !important;
+  position: relative !important;
+}
+
+/*__WOD5E_ORDER_00454__*/
+.actor.sheet .header-fields-left .resource.health,
+.actor.sheet .header-fields-left .resource.willpower,
+.actor.sheet .resource.health,
+.actor.sheet .resource.willpower {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+/*__WOD5E_ORDER_00455__*/
+.actor.sheet .resource.health .resource-content,
+.actor.sheet .resource.willpower .resource-content {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin: 0 auto !important;
+  width: 100% !important;
+}
+
+/*__WOD5E_ORDER_00456__*/
+.actor.sheet .resource-counter,
+.loom-window .actor.sheet .resource-counter {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 4px !important;
+}
+
+/*__WOD5E_ORDER_00457__*/
+.actor.sheet .resource-counter .resource-counter-step,
+.loom-window .actor.sheet .resource-counter .resource-counter-step {
+  margin: 0 1px !important;
+}
+
+/*__WOD5E_ORDER_00465__*/
+.actor.sheet .actor-header .despair .resource {
+  justify-content: center !important;
+}
+
+/*__WOD5E_ORDER_00466__*/
+.actor.sheet .actor-header .header-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+/*__WOD5E_ORDER_00468__*/
+.actor.sheet .actor-header .header-profile .name-field {
+  width: 250px;
+  position: absolute;
+  height: 35px;
+  bottom: 14px;
+  align-items: center;
+  justify-content: center;
+}
+
+/*__WOD5E_ORDER_00469__*/
+.actor.sheet .actor-header .header-profile .clickthrough {
+  pointer-events: none;
+}
+
+/*__WOD5E_ORDER_00470__*/
+.actor.sheet .actor-header .header-profile-img {
+  margin-bottom: 10px;
+  width: 240px;
+  height: 200px;
+}
+
+/*__WOD5E_ORDER_00471__*/
+.actor.sheet .actor-header .header-profile-img img {
+  height: fit-content;
+  cursor: pointer;
+  max-width: 240px;
+  max-height: 200px;
+  min-width: 50px;
+  min-height: 50px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/*__WOD5E_ORDER_00472__*/
+.actor.sheet .actor-header .charname:not(input) {
+  font-size: 35px;
+  font-family: "Modesto Condensed", serif;
+  width: 100%;
+  text-align: center;
+  backdrop-filter: blur(2px);
+  -webkit-text-stroke-width: 1px;
+  -webkit-text-stroke-color: #000000;
+}
+
+/*__WOD5E_ORDER_00473__*/
+.actor.sheet .actor-header input.charname {
+  font-size: 30px;
+  text-align: center;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  color: inherit;
+  font-family: inherit;
+}
+
+.actor.sheet .field-header.resource-label.flexrow {
+  justify-content: center;
+  gap: 12px;
+}
+.actor.sheet .field-header.resource-label.flexrow > * {
+  flex: 0 0 auto !important;
+}
+
+/*__WOD5E_ORDER_00474__*/
+.actor.sheet .actor-header .header-fields {
+  display: flex;
+  width: 100%;
+  align-self: flex-end;
+}
+
+/*__WOD5E_ORDER_00475__*/
+.actor.sheet .actor-header .header-fields .header-fields-left,
+.actor.sheet .actor-header .header-fields .header-fields-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+/*__WOD5E_ORDER_00476__*/
+.actor.sheet .actor-header .header-fields .header-fields-left .field-section,
+.actor.sheet .actor-header .header-fields .header-fields-right .field-section {
+  margin-bottom: 5px;
+  width: 320px;
+}
+
+/*__WOD5E_ORDER_00477__*/
+.actor.sheet .actor-header .header-fields .header-fields-left .field-section .shared-row,
+.actor.sheet .actor-header .header-fields .header-fields-right .field-section .shared-row {
+  max-width: 170px;
+  margin-left: 2px;
+  margin-right: 2px;
+}
+
+/*__WOD5E_ORDER_00478__*/
+.actor.sheet .actor-header .header-fields .header-fields-left {
+  padding-right: 10px;
+}
+
+/*__WOD5E_ORDER_00479__*/
+.actor.sheet .actor-header .header-fields .header-fields-right {
+  padding-left: 10px;
+}
+
+/*__WOD5E_ORDER_00480__*/
+.actor.sheet .actor-header .field-header {
+  justify-content: center;
+  margin-bottom: 0;
+}
+
+/*__WOD5E_ORDER_00483__*/
+.tab[data-tab="experience"] hr,
+.actor.sheet .tab[data-tab="experience"] hr,
+.wod5e .tab[data-tab="experience"] hr {
+  flex: 0 0 1px !important;
+  height: 1px !important;
+  min-height: 1px !important;
+  max-height: 1px !important;
+  border: 0 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.15) !important;
+  background: none !important;
+  margin: 10px 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  box-sizing: content-box !important;
+}
+
+/*__WOD5E_ORDER_00484__*/
+.tab[data-tab="experience"] .experience-trackers,
+.actor.sheet .tab[data-tab="experience"] .experience-trackers,
+.wod5e .tab[data-tab="experience"] .experience-trackers {
+  margin: 0 auto 8px auto;
+  text-align: center;
+  max-width: 280px;
+}
+
+/*__WOD5E_ORDER_00485__*/
+.tab[data-tab="experience"] .experience-trackers .tracker,
+.actor.sheet .tab[data-tab="experience"] .experience-trackers .tracker {
+  margin-bottom: 8px;
+  text-wrap: nowrap;
+}
+
+/*__WOD5E_ORDER_00486__*/
+.tab[data-tab="experience"] .experience-trackers .tracker .exp-tracker,
+.actor.sheet .tab[data-tab="experience"] .experience-trackers .tracker .exp-tracker {
+  margin: 0 10px;
+}
+
+/*__WOD5E_ORDER_00487__*/
+.tab[data-tab="experience"] .experience-trackers .tracker input,
+.actor.sheet .tab[data-tab="experience"] .experience-trackers .tracker input,
+.wod5e .tab[data-tab="experience"] .experience-trackers .tracker input {
+  width: 60px !important;
+  max-width: 60px !important;
+  min-width: 60px !important;
+  height: 32px !important;
+  max-height: 32px !important;
+  min-height: 32px !important;
+  text-align: center !important;
+  margin: 0 auto 4px auto !important;
+  font-size: 13pt !important;
+  font-weight: bold;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  box-sizing: border-box;
+}
+
+/*__WOD5E_ORDER_00488__*/
+.tab[data-tab="experience"] .experience-trackers .tracker .field-header,
+.actor.sheet .tab[data-tab="experience"] .experience-trackers .tracker .field-header {
+  font-size: 14pt;
+  margin-bottom: 6px;
+}
+
+/*__WOD5E_ORDER_00489__*/
+.tab[data-tab="experience"] .spend-experience,
+.tab[data-tab="experience"] .add-experience,
+.actor.sheet .tab[data-tab="experience"] .spend-experience,
+.actor.sheet .tab[data-tab="experience"] .add-experience {
+  font-size: 11pt !important;
+  padding: 6px 14px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  margin: 0 6px;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: none;
+  color: #e0e0e0 !important;
+  transition: all 0.15s ease;
+}
+
+/*__WOD5E_ORDER_00491__*/
+.actor.sheet .tab[data-tab="experience"] .xp-header {
+  font-weight: bold;
+  font-size: 14pt;
+}
+
+/*__WOD5E_ORDER_00492__*/
+.tab[data-tab="experience"] .xp-icon,
+.actor.sheet .tab[data-tab="experience"] .xp-icon,
+.wod5e .tab[data-tab="experience"] .xp-icon {
+  width: 22px !important;
+  max-width: 22px !important;
+  min-width: 22px !important;
+  height: 22px !important;
+  max-height: 22px !important;
+  min-height: 22px !important;
+  margin-right: 10px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 4px;
+  padding: 2px;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/*__WOD5E_ORDER_00493__*/
+.tab[data-tab="experience"] .xp-spend-icon,
+.actor.sheet .tab[data-tab="experience"] .xp-spend-icon {
+  content: var(--xp-spend-icon);
+}
+
+/*__WOD5E_ORDER_00494__*/
+.tab[data-tab="experience"] .xp-gain-icon,
+.actor.sheet .tab[data-tab="experience"] .xp-gain-icon {
+  content: var(--xp-gain-icon);
+}
+
+/*__WOD5E_ORDER_00495__*/
+.tab[data-tab="experience"] .xp-neutral-icon,
+.actor.sheet .tab[data-tab="experience"] .xp-neutral-icon {
+  content: var(--xp-neutral-icon);
+}
+
+/*__WOD5E_ORDER_00501__*/
+.actor.sheet .tab[data-tab="experience"] .spend-experience,
+.actor.sheet .tab[data-tab="experience"] .add-experience {
+  font-size: 13pt;
+  margin-left: auto;
+  font-weight: bold;
+}
+
+/*__WOD5E_ORDER_00502__*/
+.actor.sheet .tab[data-tab="features"] .character-details {
+  max-width: 400px;
+  margin-left: 10px;
+  margin-right: 10px;
+  align-self: flex-start;
+}
+
+/*__WOD5E_ORDER_00503__*/
+.actor.sheet .tab[data-tab="features"] .character-details .field-header {
+  font-size: 16pt;
+}
+
+/*__WOD5E_ORDER_00504__*/
+.actor.sheet .tab[data-tab="features"] .character-details .detail-row {
+  width: 100%;
+  margin-bottom: 5px;
+}
+
+/*__WOD5E_ORDER_00505__*/
+.actor.sheet .tab[data-tab="features"] .character-details .detail-row .shared-row {
+  margin-left: 2px;
+  margin-right: 2px;
+}
+
+/*__WOD5E_ORDER_00506__*/
+.actor.sheet .tab[data-tab="features"] .character-details .description-field {
+  width: -webkit-fill-available;
+  width: -moz-available;
+}
+
+/*__WOD5E_ORDER_00507__*/
+.actor.sheet .tab[data-tab="features"] .character-details .description-field .resource-label {
+  flex-wrap: nowrap;
+  display: inline-flex;
+}
+
+/*__WOD5E_ORDER_00508__*/
+.actor.sheet .tab[data-tab="features"] .character-details .description-field .description-content {
+  text-align: initial;
+}
+
+/*__WOD5E_ORDER_00509__*/
+.actor.sheet .tab[data-tab="features"] .features-list .category {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/*__WOD5E_ORDER_00510__*/
+.actor.sheet .tab[data-tab="equipment"] .equipment-notes {
+  max-width: 400px;
+  margin-left: 10px;
+  margin-right: 10px;
+  align-self: flex-start;
+}
+
+/*__WOD5E_ORDER_00511__*/
+.actor.sheet .tab[data-tab="equipment"] .equipment-notes .field-header {
+  font-size: 16pt;
+}
+
+/*__WOD5E_ORDER_00512__*/
+.actor.sheet .tab[data-tab="equipment"] .equipment-list .category {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/*__WOD5E_ORDER_00513__*/
+.actor.sheet .tab[data-tab="biography"] .detailed-section {
+  align-self: flex-start;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/*__WOD5E_ORDER_00514__*/
+.actor.sheet .tab[data-tab="biography"] .detailed-section .details-header {
+  text-align: center;
+}
+
+/*__WOD5E_ORDER_00515__*/
+.actor.sheet .tab[data-tab="biography"] .detailed-section .detail {
+  margin-left: 10px;
+  margin-right: 10px;
+  text-align: center;
+}
+
+/*__WOD5E_ORDER_00516__*/
+.actor.sheet .tab[data-tab="biography"] .detailed-section input {
+  text-align: center;
+}
+
+/*__WOD5E_ORDER_00517__*/
+.actor.sheet .tab[data-tab="biography"] .detailed-section input.number {
+  min-width: 100px;
+}
+
+/*__WOD5E_ORDER_00518__*/
+.actor.sheet .tab[data-tab="biography"] .descriptive-section {
+  margin-top: 10px;
+  align-items: flex-start;
+}
+
+/*__WOD5E_ORDER_00519__*/
+.actor.sheet .tab[data-tab="biography"] .descriptive-section .field-header {
+  font-size: 16pt;
+}
+
+/*__WOD5E_ORDER_00520__*/
+.actor.sheet .tab[data-tab="biography"] .descriptive-section .description-field {
+  margin-bottom: 5px;
+  padding: 5px;
+}
+
+/*__WOD5E_ORDER_00521__*/
+.actor.sheet .tab[data-tab="biography"] .descriptive-section .resource-label {
+  flex-wrap: nowrap;
+  display: inline-flex;
+}
+
+/*__WOD5E_ORDER_00522__*/
+.actor.sheet .tab[data-tab="notepad"] .note-container {
+  padding: 3px;
+  margin: 5px;
+  width: 50%;
+  align-self: flex-start;
+}
+
+/*__WOD5E_ORDER_00523__*/
+.actor.sheet .tab[data-tab="notepad"] .note-container .field-header {
+  font-size: 16pt;
+}
+
+/*__WOD5E_ORDER_00524__*/
+.actor.sheet .toggle-limited {
+  font-size: 13pt;
+  margin-left: 5px;
+  margin-top: 3px;
+  cursor: pointer;
+}
+
+/*__WOD5E_ORDER_00525__*/
+.actor.sheet .discipline-description,
+.actor.sheet .edge-description,
+.actor.sheet .gift-description {
+  width: 100%;
+  resize: none;
+  font-family: Vollkorn, serif;
+  line-height: 1.6em;
+  word-spacing: 0.05em;
+  font-size: 1em;
+  border: 0;
+  height: auto;
+  font-weight: 500;
+  margin-bottom: -5px;
+}
+
+/*__WOD5E_ORDER_00526__*/
+.actor.sheet .sheet-banner {
+  text-align: center;
+  margin: -10px -10px 0 0;
+  font-size: 14pt;
+  padding: 3px;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+
+/*__WOD5E_ORDER_00527__*/
+.actor.sheet .sheet-banner .actor-type-field {
+  text-align: left;
+  padding-left: 5px;
+}
+
+/*__WOD5E_ORDER_00528__*/
+.actor.sheet .sheet-banner .sheet-label {
+  text-align: right;
+  padding-right: 5px;
+}
+
+/*__WOD5E_ORDER_00529__*/
+.actor.sheet .resource-plus,
+.actor.sheet .resource-minus {
+  cursor: pointer;
+  flex-grow: 0;
+}
+
+/*__WOD5E_ORDER_00530__*/
+.actor.sheet .resource-plus {
+  margin-left: 5px;
+}
+
+/*__WOD5E_ORDER_00531__*/
+.actor.sheet .resource-minus {
+  margin-right: 5px;
+}
+
+/*__WOD5E_ORDER_00532__*/
+.actor.sheet .lock-btn,
+.loom-window .actor.sheet .lock-btn {
+  max-width: 40px;
+  width: 40px !important;
+  height: 40px !important;
+  min-width: 40px !important;
+  min-height: 40px !important;
+  align-self: center;
+  border-radius: 6px !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  background-color: rgba(0, 0, 0, 0.4) !important;
+  color: var(--color-text-primary, #e8e8e6) !important;
+  padding: 0 !important;
+  margin: 4px auto !important;
+  box-shadow: none !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  line-height: normal !important;
+}
+
+/*__WOD5E_ORDER_00533__*/
+.actor.sheet .lock-btn i,
+.loom-window .actor.sheet .lock-btn i {
+  margin: auto;
+  font-size: 14pt;
+}
+
+/*__WOD5E_ORDER_00534__*/
+.actor.sheet .lock-btn:hover,
+.loom-window .actor.sheet .lock-btn:hover {
+  background-color: rgba(0, 0, 0, 0.8) !important;
+  color: #fff !important;
+  border-color: rgba(255, 255, 255, 0.4) !important;
+}
+
+/*__WOD5E_ORDER_00535__*/
+.actor.sheet section .tab {
+  padding: 8px;
+}
+
+/*__WOD5E_ORDER_00536__*/
+.actor.sheet .tabs-container {
+  position: absolute;
+  top: 30px;
+  right: 100%;
+  left: auto;
+  width: 52px;
+  height: auto;
+  overflow: visible;
+  border-radius: 8px 0 0 8px;
+  border: 1px solid var(--vampire-color-1, #650202);
+  border-right: none;
+  background: var(--system-dark-color-1, #0c0a0df5);
+  box-shadow: -4px 4px 12px rgba(0, 0, 0, 0.6);
+  z-index: 10;
+}
+
+/*__WOD5E_ORDER_00537__*/
+.actor.sheet .sheet-tabs {
+  display: flex !important;
+  flex-direction: column !important;
+  height: auto !important;
+  align-items: center !important;
+  width: 100% !important;
+  justify-content: flex-start !important;
+  overflow: visible;
+  background: transparent !important;
+  gap: 4px;
+  border: none !important;
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+  position: relative !important;
+  top: auto !important;
+  margin: 0 !important;
+  padding: 6px 0 !important;
+}
+
+/*__WOD5E_ORDER_00538__*/
+.actor.sheet .sheet-tabs > [data-tab] {
+  display: flex;
+  height: 50px;
+  width: 50px;
+  cursor: pointer;
+  justify-content: center;
+  align-items: center;
+  font-size: 15pt;
+  padding: 5px;
+}
+
+/*__WOD5E_ORDER_00539__*/
+.actor.sheet .sheet-tabs > [data-tab] .navicon {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+/*__WOD5E_ORDER_00540__*/
+.actor.sheet .sheet-tabs > [data-tab] .navicon i,
+.actor.sheet .sheet-tabs > [data-tab] .navicon .wod5e-symbol {
+  width: 100%;
+}
+
+/*__WOD5E_ORDER_00558__*/
+.actor.sheet .resource-header {
+  display: block;
+  font-weight: 200;
+  font-size: 20pt;
+  width: 90%;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  text-wrap: nowrap;
+}
+
+/*__WOD5E_ORDER_00559__*/
+.actor.sheet .stats-container {
+  display: flex;
+  flex-flow: column;
+  margin: 5px;
+}
+
+/*__WOD5E_ORDER_00560__*/
+.actor.sheet .stats-container .stats-list {
+  display: flex;
+  flex-flow: column;
+  flex-grow: 1;
+  flex-shrink: 0;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/*__WOD5E_ORDER_00561__*/
+.actor.sheet .stats-container .stats-list .attribute,
+.actor.sheet .stats-container .stats-list .skill {
+  display: flex;
+  justify-content: space-between;
+}
+
+/*__WOD5E_ORDER_00562__*/
+.actor.sheet .specialty {
+  position: relative;
+  top: -5px;
+  font-size: 10pt;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/*__WOD5E_ORDER_00563__*/
+.actor.sheet .stats-content {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 5px;
+}
+
+/*__WOD5E_ORDER_00564__*/
+.actor.sheet .stats-content .skills-attributes,
+.actor.sheet .stats-content .side-panel {
+  flex: 1 1 auto;
+}
+
+/*__WOD5E_ORDER_00565__*/
+.actor.sheet .stats-content .side-panel {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  gap: 16px !important;
+  justify-content: center !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 10px 0 !important;
+}
+
+.actor.sheet .stats-content .side-panel .stat-panel-section {
+  flex: 1 1 240px !important;
+  min-width: 200px !important;
+  max-width: 450px !important;
+}
+
+/*__WOD5E_ORDER_00571__*/
+.actor.sheet .stats-content .edit-skill {
+  margin-left: -15px;
+}
+
+/*__WOD5E_ORDER_00572__*/
+.actor.sheet .stats-content .stats-container .skill-attribute-input {
+  height: 20px;
+}
+
+/*__WOD5E_ORDER_00573__*/
+.actor.sheet .stats-content .stats-container .stats-footer {
+  text-align: center;
+}
+
+/*__WOD5E_ORDER_00581__*/
+.actor.sheet .loom-window-body,
+.actor.sheet form {
+  position: relative;
+}
+
+/*__WOD5E_ORDER_00583__*/
+.actor.sheet.loom-window {
+  overflow: visible !important;
+}
+
+/*__WOD5E_ORDER_00584__*/
+.actor.sheet .loom-window-body {
+  position: relative;
+  overflow: visible !important;
+  padding: 0 !important;
+  gap: 0 !important;
+}
+
+/* =========================================================
+   SOBREPOSIÇÃO DO MOTOR LOOMVTT PARA FICHAS WOD5E
+   Garante autoridade do sistema sobre as regras do core
+   ========================================================= */
+
+/* Abas: protege tanto .sheet-tabs quanto .tabs dentro do container */
+.actor.sheet .tabs-container .tabs,
+.loom-window .actor.sheet .tabs-container .tabs {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  gap: 2px !important;
+  overflow: visible !important;
+}
+
+/* Grupos de formulário (.form-group) sem a divisão forçada de 30%/60% do core */
+.actor.sheet .form-group .form-fields,
+.loom-window .actor.sheet .form-group .form-fields {
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+
+.actor.sheet .file-picker-btn,
+.loom-window .actor.sheet .file-picker-btn {
+  flex: 0 0 32px !important;
+  width: 32px !important;
+  height: 32px !important;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  color: var(--color-text-primary, #e8e8e6) !important;
+  border-radius: 4px !important;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.18) !important;
+  }
+}
+
+.actor.sheet .form-group,
+.actor.sheet .form-group-horizontal,
+.loom-window .actor.sheet .form-group,
+.loom-window .actor.sheet .form-group-horizontal {
+  display: flex !important;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+.actor.sheet .form-group > label,
+.actor.sheet .form-group-horizontal > label,
+.loom-window .actor.sheet .form-group-horizontal > label {
+  flex: 0 0 auto !important;
+  width: auto !important;
+}
+.actor.sheet .form-group > input,
+.actor.sheet .form-group > select,
+.actor.sheet .form-group > textarea,
+.actor.sheet .form-group-horizontal > input,
+.actor.sheet .form-group-horizontal > select,
+.actor.sheet .form-group-horizontal > textarea,
+.loom-window .actor.sheet .form-group-horizontal > input:not([type="checkbox"]),
+.loom-window .actor.sheet .form-group-horizontal > select,
+.loom-window .actor.sheet .form-group-horizontal > textarea {
+  flex: 1 1 auto !important;
+  width: auto !important;
+  min-width: 0;
+}
+
+/* Tabelas limpas para itens, listas e inventários */
+.actor.sheet table {
+  margin-bottom: 0 !important;
+  border-collapse: collapse;
+}
+.actor.sheet th,
+.actor.sheet td {
+  padding: 4px 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Imagens sem border-radius indesejado do core */
+.actor.sheet img:not(.profile-img) {
+  border-radius: 0;
+}
+
+/* Links sem cor de acento padrão do core */
+.actor.sheet a {
+  color: inherit;
+  &:hover {
+    color: var(--vampire-color-2, #ff2b2b);
+  }
+}
+
+/* Cabeçalho da janela integrado ao banner de arte da ficha */
+.actor.sheet .loom-window-header,
+.loom-window.actor.sheet .loom-window-header {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.65) 0%, rgba(0, 0, 0, 0.15) 60%, transparent 100%) !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+  z-index: 10 !important;
+}
+
+.actor.sheet .loom-window-header .loom-window-title {
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+  opacity: 0.85;
+}
+
+.actor.sheet .loom-window-controls button {
+  color: #fff !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+}
+
+/* Dock de abas flutuando externamente à esquerda */
+.actor.sheet .tabs-container,
+.loom-window .actor.sheet .tabs-container,
+.actor.sheet.loom-window .tabs-container,
+.actor.sheet.loom-window .loom-window-body .tabs-container {
+  position: absolute !important;
+  top: 30px !important;
+  right: 100% !important;
+  left: auto !important;
+  width: 52px !important;
+  height: auto !important;
+  overflow: visible !important;
+  border-radius: 8px 0 0 8px !important;
+  border: 1px solid var(--vampire-color-1, #650202) !important;
+  border-right: none !important;
+  background: var(--system-dark-color-1, #0c0a0df5) !important;
+  box-shadow: -4px 4px 12px rgba(0, 0, 0, 0.6) !important;
+  z-index: 10 !important;
+}
+
+.actor.sheet.werewolf .tabs-container,
+.loom-window .actor.sheet.werewolf .tabs-container {
+  border-color: var(--werewolf-color-1, #4e2100) !important;
+}
+
+.actor.sheet.hunter .tabs-container,
+.loom-window .actor.sheet.hunter .tabs-container {
+  border-color: var(--hunter-color-1, #cf5b00) !important;
+}
+
+.actor.sheet.mortal .tabs-container,
+.loom-window .actor.sheet.mortal .tabs-container {
+  border-color: var(--mortal-color-1, #3a3a3a) !important;
+}
+
+/*__WOD5E_ORDER_00596__*/
+.actor.sheet .tabs-container .sheet-tabs,
+.loom-window .actor.sheet .tabs-container .sheet-tabs,
+.actor.sheet.loom-window .tabs-container .sheet-tabs,
+.actor.sheet.loom-window .loom-window-body .tabs-container .sheet-tabs {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 6px 0 !important;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  position: relative !important;
+  top: auto !important;
+  gap: 4px !important;
+  overflow: visible !important;
+}
+
+/*__WOD5E_ORDER_00598__*/
+.actor.sheet .tabs-container .sheet-tabs > [data-tab],
+.loom-window .actor.sheet .tabs-container .sheet-tabs > [data-tab],
+.actor.sheet.loom-window .tabs-container .sheet-tabs > [data-tab] {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 40px !important;
+  height: 40px !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  text-align: center !important;
+  border: none !important;
+  border-radius: 6px !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+  }
+
+  &.active {
+    background: rgba(255, 255, 255, 0.14) !important;
+    border: none !important;
+  }
+}
+
+/*__WOD5E_ORDER_00600__*/
+.actor.sheet.loom-window .sheet-tabs > [data-tab] .navicon {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  /* This centers it horizontally */
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/*__WOD5E_ORDER_00602__*/
+.actor.sheet.loom-window .sheet-tabs > [data-tab] {
+  width: 100% !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+
+/*__WOD5E_ORDER_00604__*/
+.actor.sheet.loom-window .sheet-tabs > [data-tab] {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+
+/*__WOD5E_ORDER_00605__*/
+.actor.sheet.loom-window .sheet-tabs > [data-tab] .navicon,
+.actor.sheet.loom-window .sheet-tabs > [data-tab] .navicon i {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  text-align: center !important;
+  margin: 0 auto !important;
+  width: 100% !important;
+}
+
+/*__WOD5E_ORDER_00607__*/
+.actor.sheet.loom-window .sheet-tabs > [data-tab] .navicon i,
+.actor.sheet.loom-window .sheet-tabs > [data-tab] .navicon .wod5e-symbol {
+  display: block !important;
+  text-align: center !important;
+  width: 100% !important;
+}
+
+/*__WOD5E_ORDER_00611__*/
+.actor.sheet.loom-window .sheet-body .skill .resource-label {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+}
+
+/*__WOD5E_ORDER_00614__*/
+.actor.sheet.loom-window .sheet-body .skills-list .stat-row,
+.actor.sheet.loom-window .sheet-body .attributes-list .stat-row {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+  margin-bottom: 2px !important;
+}
+
+/*__WOD5E_ORDER_02010__*/
+.actor.sheet .tab[data-tab="experience"] .grid-2col > .flexcol,
+.actor.sheet .tab[data-tab="experience"] .xp-history {
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/*__WOD5E_ORDER_02011__*/
+.actor.sheet .tab[data-tab="experience"] .xp-header {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) 64px 56px;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 7px 8px 7px 36px;
+  margin: 0 0 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 4px 4px 0 0;
+  background: rgba(0, 0, 0, 0.28);
+}
+
+/*__WOD5E_ORDER_02012__*/
+.actor.sheet .tab[data-tab="experience"] .xp-header-label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+  line-height: 1.15;
+}
+
+/*__WOD5E_ORDER_02013__*/
+.actor.sheet .tab[data-tab="experience"] .xp-header .xp-amount,
+.actor.sheet .tab[data-tab="experience"] .xp-header .xp-controls {
+  text-align: center;
+}
+
+/*__WOD5E_ORDER_02014__*/
+.actor.sheet .tab[data-tab="experience"] .experience-entry {
+  display: grid !important;
+  grid-template-columns: 22px minmax(0, 1fr) 64px 56px;
+  gap: 8px;
+  align-items: center !important;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/*__WOD5E_ORDER_02015__*/
+.actor.sheet .tab[data-tab="experience"] .experience-entry .xp-icon {
+  margin: 0;
+}
+
+/*__WOD5E_ORDER_02016__*/
+.actor.sheet .tab[data-tab="experience"] .experience-entry .xp-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/*__WOD5E_ORDER_02017__*/
+.actor.sheet .tab[data-tab="experience"] .experience-entry .xp-amount {
+  min-width: 0;
+  text-align: right;
+}
+
+/*__WOD5E_ORDER_02018__*/
+.actor.sheet .tab[data-tab="experience"] .experience-entry .xp-controls {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  margin-left: 0;
+}
+
+/*__WOD5E_ORDER_02019__*/
+.actor.sheet .tab[data-tab="experience"] .experience-entry .xp-control {
+  flex: 0 0 auto;
+}
+
+
+/* ==========================================================================
+   WOD5E Actor Sheet — Dark Gothic Tactile Architecture
+   Appended after ordered rules so splat/theme cascades stay intact.
+   ========================================================================== */
+
+/* Base Splat Design Tokens (default vampire palette; overridden per splat) */
+.loom-window.wod5e.actor.sheet {
+  --rd-s1: var(--vampire-color-1, #650202);
+  --rd-s2: var(--vampire-color-3, #f51f1f);
+  --rd-s-hi: #ff8f8f;
+  --rd-s-deep: #2c0202;
+  --rd-glow: rgba(224, 43, 43, 0.36);
+  --rd-soft: rgba(116, 13, 13, 0.26);
+  --rd-line: rgba(216, 67, 67, 0.42);
+  --rd-trim: rgba(216, 67, 67, 0.22);
+  --rd-frame: url("/marketplace/rulesets/wod5e/assets/ui/frames/vampire-portrait-frame.png");
+  --rd-ink: #f1ebe4;
+  --rd-muted: #aba39f;
+
+  background-color: #111015 !important;
+  background-blend-mode: normal !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.82), 0 0 18px rgba(0, 0, 0, 0.5) !important;
+}
+
+.loom-window.wod5e.actor.sheet .loom-window-header .loom-window-title {
+  visibility: hidden !important;
+}
+
+.loom-window.wod5e.actor.sheet .loom-window-body {
+  display: flex !important;
+  flex-direction: column !important;
+  padding: 0 !important;
+  border-radius: 7px;
+  color: var(--rd-ink);
+}
+
+.loom-window.wod5e.actor.sheet .loom-window-body > section.tab.active {
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  height: auto !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  padding: 14px 18px 20px 18px !important;
+}
+
+.loom-window.wod5e.actor.sheet .loom-window-body > section.tab.active::-webkit-scrollbar {
+  display: block !important;
+  width: 8px !important;
+}
+.loom-window.wod5e.actor.sheet .loom-window-body > section.tab.active::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.45);
+  border-left: 1px solid var(--rd-trim);
+}
+.loom-window.wod5e.actor.sheet .loom-window-body > section.tab.active::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--rd-s2), var(--rd-s1) 55%, var(--rd-s-deep));
+  border: 1px solid var(--rd-line);
+  border-radius: 4px;
+  box-shadow: 0 0 6px var(--rd-glow);
+}
+.loom-window.wod5e.actor.sheet .loom-window-body > section.tab.active::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--rd-s-hi), var(--rd-s2) 55%, var(--rd-s1));
+}
+/* Firefox has no ::-webkit-scrollbar; Chromium ignores those pseudos once scrollbar-color is set */
+@supports not selector(::-webkit-scrollbar) {
+  .loom-window.wod5e.actor.sheet .loom-window-body > section.tab.active {
+    scrollbar-width: thin !important;
+    scrollbar-color: var(--rd-s2) rgba(0, 0, 0, 0.45) !important;
+  }
+}
+
+/* Bottom type banner stays in normal flex flow below the scroll area (never overlaps) */
+.loom-window.wod5e.actor.sheet .loom-window-body > div:last-child {
+  flex: 0 0 auto !important;
+}
+
+.loom-window.wod5e.actor.sheet .sheet-banner {
+  position: static !important;
+  bottom: auto !important;
+  margin: 0 !important;
+  width: 100% !important;
+  padding: 5px 12px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+  color: #f6efe6 !important;
+  background: linear-gradient(180deg, var(--rd-s1) 0%, var(--rd-s-deep) 100%) !important;
+  border-top: 1px solid var(--rd-line) !important;
+  border-radius: 0 0 7px 7px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14) !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85) !important;
+}
+
+/* Left Floating Dock — seamlessly fused to window, borderless icons + glowing active rail */
+.loom-window.wod5e.actor.sheet .tabs-container {
+  top: 34px !important;
+  right: calc(100% - 1px) !important;
+  left: auto !important;
+  width: 50px !important;
+  border-radius: 10px 0 0 10px !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-right: none !important;
+  background: linear-gradient(90deg, #0f0e13 0%, #141319 100%) !important;
+  box-shadow: -8px 8px 22px rgba(0, 0, 0, 0.65) !important;
+  z-index: 20 !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs {
+  padding: 6px 0 !important;
+  gap: 2px !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs > [data-tab] {
+  position: relative !important;
+  width: 100% !important;
+  height: 40px !important;
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  margin: 0 !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs > [data-tab] .navicon {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #9e9694 !important;
+  transition: color 0.15s ease !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs > [data-tab]:hover {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.06), transparent) !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs > [data-tab]:hover .navicon {
+  color: #ffffff !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs > [data-tab].active {
+  background: radial-gradient(circle at 22% 50%, var(--rd-glow) 0%, transparent 74%) !important;
+  border: none !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs > [data-tab].active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 8px;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: var(--rd-s2);
+  box-shadow: 0 0 8px var(--rd-s2);
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs > [data-tab].active .navicon,
+.loom-window.wod5e.actor.sheet .tabs-container .sheet-tabs > [data-tab].active .navicon .wod5e-symbol {
+  background: transparent !important;
+  border: none !important;
+  color: #ffffff !important;
+  text-shadow: 0 0 10px var(--rd-glow) !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .lock-btn {
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  min-height: 36px !important;
+  margin-top: 8px !important;
+  background: rgba(255, 255, 255, 0.04) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 6px !important;
+  color: #a8a09d !important;
+}
+
+.loom-window.wod5e.actor.sheet .tabs-container .lock-btn:hover {
+  background: var(--rd-soft) !important;
+  border-color: var(--rd-line) !important;
+  color: #ffffff !important;
+}
+
+/* Hero Header (preserves default Actor_Header_Background.webp AND custom player headerbg) */
+.loom-window.wod5e.actor.sheet .actor-header {
+  position: relative;
+  padding: 38px 18px 12px 18px !important;
+  border-bottom: 1px solid var(--rd-line) !important;
+  box-shadow: inset 0 -22px 28px -16px rgba(10, 9, 13, 0.92);
+  border-radius: 7px 7px 0 0 !important;
+  gap: 10px;
+}
+
+/* Portrait with real per-splat ornate PNG frame overlay */
+.loom-window.wod5e.actor.sheet .actor-header .header-profile {
+  flex: 0 0 auto;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .header-profile-img {
+  position: relative !important;
+  width: 204px !important;
+  height: 204px !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.8));
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .header-profile-img img.profile-img {
+  width: 178px !important;
+  height: 178px !important;
+  max-width: 178px !important;
+  max-height: 178px !important;
+  min-width: 178px !important;
+  min-height: 178px !important;
+  object-fit: cover !important;
+  border: none !important;
+  border-radius: 2px !important;
+  display: block;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .header-profile-img::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--rd-frame) center / contain no-repeat;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .header-profile .name-field {
+  width: 196px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  bottom: 12px !important;
+  z-index: 4;
+  background: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.82) 38%, rgba(0, 0, 0, 0.94) 100%);
+  padding: 6px 6px 3px 6px;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .header-profile .name-field h1.charname,
+.loom-window.wod5e.actor.sheet .actor-header .header-profile .name-field .charname {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  font-size: 30px !important;
+  line-height: 1.12 !important;
+  margin: 0 !important;
+  text-align: center !important;
+  color: #ffffff !important;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.95) !important;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .header-profile .name-field input.charname {
+  font-size: 22px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  line-height: 1.18 !important;
+  text-align: center !important;
+  color: #ffffff !important;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.95) !important;
+}
+
+/* Header sculpted translucent plaques */
+.loom-window.wod5e.actor.sheet .actor-header .header-fields .field-section {
+  width: 100% !important;
+  max-width: 330px;
+  background: linear-gradient(180deg, rgba(22, 20, 28, 0.84) 0%, rgba(12, 11, 16, 0.9) 100%);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  padding: 7px 10px;
+  margin-bottom: 7px;
+  box-shadow:
+    0 6px 16px rgba(0, 0, 0, 0.58),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 -2px 5px rgba(0, 0, 0, 0.65);
+  box-sizing: border-box;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .field-header,
+.loom-window.wod5e.actor.sheet .actor-header .resource-label {
+  color: #f3ece4 !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .resource,
+.loom-window.wod5e.actor.sheet .actor-header input:not(.charname) {
+  background: rgba(8, 7, 11, 0.55) !important;
+  border: 1px solid rgba(255, 255, 255, 0.11) !important;
+  border-radius: 5px !important;
+  min-height: 30px !important;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.65) !important;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .resource.health,
+.loom-window.wod5e.actor.sheet .actor-header .resource.willpower {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 2px 0 !important;
+  min-height: 26px !important;
+}
+
+/* Item icon inside Clan / Tribe / Auspice / Creed / Drive / Predator / Resonance slots */
+.loom-window.wod5e.actor.sheet .resource .data-item-icon {
+  width: 20px !important;
+  height: 20px !important;
+  min-width: 20px !important;
+  max-width: 20px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  margin-right: 6px !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  flex: 0 0 auto !important;
+}
+
+.loom-window.wod5e.actor.sheet .resource:has(.data-item),
+.loom-window.wod5e.actor.sheet .header-fields-right .shared-row .resource {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  padding: 4px 28px 4px 10px !important;
+  gap: 0 !important;
+}
+
+.loom-window.wod5e.actor.sheet .resource .data-item {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  text-align: left !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+.loom-window.wod5e.actor.sheet .resource .edit-data-item,
+.loom-window.wod5e.actor.sheet .resource .add-data-item {
+  right: 8px !important;
+}
+
+/* Rouse & Rage seal buttons */
+.loom-window.wod5e.actor.sheet .rouse-button,
+.loom-window.wod5e.actor.sheet .rage-button {
+  width: 34px !important;
+  max-width: 34px !important;
+  height: 34px !important;
+  margin: 0 0 0 8px !important;
+  border-radius: 7px !important;
+  background: radial-gradient(circle at 32% 25%, var(--rd-s2) 0%, var(--rd-s1) 62%, var(--rd-s-deep) 100%) !important;
+  border: 1px solid rgba(255, 210, 210, 0.32) !important;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.7), 0 0 10px var(--rd-glow), inset 0 1px 1px rgba(255, 255, 255, 0.22) !important;
+  color: #ffffff !important;
+}
+
+.loom-window.wod5e.actor.sheet .rouse-button:hover,
+.loom-window.wod5e.actor.sheet .rage-button:hover {
+  filter: brightness(1.15);
+}
+
+/* Splat action buttons */
+.loom-window.wod5e.actor.sheet button.vampire-button,
+.loom-window.wod5e.actor.sheet button.werewolf-button,
+.loom-window.wod5e.actor.sheet button.hunter-button {
+  background: linear-gradient(180deg, var(--rd-s2) 0%, var(--rd-s1) 55%, var(--rd-s-deep) 100%) !important;
+  border: 1px solid rgba(255, 200, 200, 0.28) !important;
+  border-radius: 5px !important;
+  color: #ffffff !important;
+  padding: 5px 10px !important;
+  min-height: 30px !important;
+  font-size: 12.5px !important;
+  line-height: 1.2 !important;
+  white-space: nowrap !important;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.2) !important;
+  transition: filter 0.14s ease;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .header-fields-right .field-section > .shared-row {
+  min-width: 0 !important;
+  flex: 1 1 0 !important;
+}
+
+.loom-window.wod5e.actor.sheet .actor-header .header-fields-right .field-section > .shared-row:has(button) {
+  flex: 0 0 auto !important;
+}
+
+.loom-window.wod5e.actor.sheet button.vampire-button:hover,
+.loom-window.wod5e.actor.sheet button.werewolf-button:hover,
+.loom-window.wod5e.actor.sheet button.hunter-button:hover {
+  filter: brightness(1.14);
+}
+
+/* Sculpted Recessed Body Panels */
+.loom-window.wod5e.actor.sheet .stats-container,
+.loom-window.wod5e.actor.sheet .item-list .category {
+  background: linear-gradient(180deg, rgba(11, 10, 14, 0.84) 0%, rgba(18, 17, 23, 0.9) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 7px !important;
+  box-shadow:
+    inset 0 2px 10px rgba(0, 0, 0, 0.78),
+    inset 0 0 0 1px var(--rd-trim),
+    0 6px 16px rgba(0, 0, 0, 0.42) !important;
+  padding: 8px 10px !important;
+}
+
+.loom-window.wod5e.actor.sheet .resource-header {
+  border-bottom: 1px solid transparent !important;
+  border-image: linear-gradient(90deg, transparent, var(--rd-line), var(--rd-s2), var(--rd-line), transparent) 1 !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+  color: #f0e8df !important;
+  padding-bottom: 4px !important;
+  margin-bottom: 8px !important;
+}
+
+.loom-window.wod5e.actor.sheet .stats-container .stats-footer {
+  background: rgba(255, 255, 255, 0.03) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09) !important;
+  border-top: none !important;
+  padding: 5px 0 !important;
+  margin-bottom: 6px !important;
+  border-radius: 4px 4px 0 0;
+}
+
+.loom-window.wod5e.actor.sheet .stats-container .stats-footer .field-header {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.14em !important;
+  text-transform: uppercase !important;
+  color: var(--rd-muted) !important;
+}
+
+.loom-window.wod5e.actor.sheet .stats-container.skills .stats-footer {
+  display: none !important;
+}
+
+.loom-window.wod5e.actor.sheet .stats-container .stats-list .attribute,
+.loom-window.wod5e.actor.sheet .stats-container .stats-list .skill {
+  padding: 3px 6px;
+  border-radius: 4px;
+  transition: background 0.12s ease;
+}
+
+.loom-window.wod5e.actor.sheet .stats-container .stats-list .attribute:hover,
+.loom-window.wod5e.actor.sheet .stats-container .stats-list .skill:hover {
+  background: rgba(255, 255, 255, 0.045);
+}
+
+/* Specialty wax badge "S" */
+.loom-window.wod5e.actor.sheet .specialty {
+  top: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 16px !important;
+  height: 16px !important;
+  border-radius: 50% !important;
+  font-size: 9px !important;
+  color: #ffffff !important;
+  background: radial-gradient(circle at 35% 30%, var(--rd-s2), var(--rd-s1) 70%, var(--rd-s-deep)) !important;
+  border: 1px solid rgba(255, 200, 200, 0.3) !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.7), 0 0 6px var(--rd-glow) !important;
+  text-shadow: none !important;
+}
+
+/* Clean inputs & selects inside tabs */
+.loom-window.wod5e.actor.sheet section.tab input:not([type="checkbox"]):not([type="radio"]),
+.loom-window.wod5e.actor.sheet section.tab select,
+.loom-window.wod5e.actor.sheet section.tab textarea {
+  background: rgba(8, 7, 11, 0.72) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 5px !important;
+  color: var(--rd-ink) !important;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.65);
+}
+
+.loom-window.wod5e.actor.sheet section.tab input:focus,
+.loom-window.wod5e.actor.sheet section.tab select:focus,
+.loom-window.wod5e.actor.sheet section.tab textarea:focus {
+  border-color: var(--rd-s2) !important;
+  outline: none !important;
+}
+
+/* Experience Tab — fix "Quantidad\ne" wrap while keeping exp-gain/spend icons intact */
+.loom-window.wod5e.actor.sheet .tab[data-tab="experience"] .xp-header {
+  grid-template-columns: minmax(0, 1fr) 86px 56px !important;
+  background: rgba(0, 0, 0, 0.42) !important;
+  border-bottom: 1px solid var(--rd-line) !important;
+}
+
+.loom-window.wod5e.actor.sheet .tab[data-tab="experience"] .xp-header .xp-amount {
+  white-space: nowrap !important;
+}
+
+.loom-window.wod5e.actor.sheet .tab[data-tab="experience"] .experience-entry {
+  grid-template-columns: 22px minmax(0, 1fr) 86px 56px !important;
+  border: 1px solid rgba(255, 255, 255, 0.06) !important;
+  background: rgba(0, 0, 0, 0.3) !important;
+}
+
+.loom-window.wod5e.actor.sheet .tab[data-tab="experience"] .add-experience,
+.loom-window.wod5e.actor.sheet .tab[data-tab="experience"] .spend-experience {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(0, 0, 0, 0.35)) !important;
+  border: 1px solid var(--rd-line) !important;
+  border-radius: 5px !important;
+}

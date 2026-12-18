@@ -1,0 +1,34 @@
+# IDE
+.idea/
+.vs/
+.agents/
+
+# Node Modules
+node_modules/
+npm-debug.log
+
+
+# Old Graphics
+assets/images/old/
+*.zip
+display/.backups/
+
+# Lock file
+*.lock
+
+# Local-only folders (moved from .git/info/exclude)
+.kilo/worktrees/
+.kilo/agent-manager.json
+.kilo/setup-script
+.kilo/setup-script.sh
+.kilo/setup-script.ps1
+.kilo/setup-script.cmd
+.kilo/setup-script.bat
+.kilocode/worktrees/
+.kilocode/agent-manager.json
+.kilocode/setup-script
+.kilocode/setup-script.sh
+.kilocode/setup-script.ps1
+.kilocode/setup-script.cmd
+.kilocode/setup-script.bat
+ignored/
