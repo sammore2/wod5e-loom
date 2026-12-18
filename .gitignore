@@ -17,18 +17,4 @@ display/.backups/
 *.lock
 
 # Local-only folders (moved from .git/info/exclude)
-.kilo/worktrees/
-.kilo/agent-manager.json
-.kilo/setup-script
-.kilo/setup-script.sh
-.kilo/setup-script.ps1
-.kilo/setup-script.cmd
-.kilo/setup-script.bat
-.kilocode/worktrees/
-.kilocode/agent-manager.json
-.kilocode/setup-script
-.kilocode/setup-script.sh
-.kilocode/setup-script.ps1
-.kilocode/setup-script.cmd
-.kilocode/setup-script.bat
 ignored/
