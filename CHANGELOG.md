@@ -3,9 +3,11 @@
 All notable changes to this project are documented here.
 Each release tag `vX.Y.Z` publishes the section headed `## [X.Y.Z]` as its release notes.
 
-## [Unreleased]
+## [2.2.0]
 
 ### Added
+- **Painel de combate:** a iniciativa segue a ordem em que cada um declara a ação. Há ataque, defesa, contra-ataque, rolagem única, confronto social (com modificadores do Narrador) e fuga; a Força de Vontade pode ser usada antes de confirmar, e o dano vai direto para a Vitalidade.
+- **Armas:** opção "Dano agravado" na ficha da arma.
 - **Loot (Loom 4):** baús, objetos e SPCs caídos podem guardar armas, armaduras, equipamentos e talismãs. Não há moedas. Trancas abrem com a chave, pelo Narrador, com Destreza + Ladroagem ou com Força + Atletismo.
 - **Testes em tiles (Loom 4):** um tile pode pedir uma parada de dados do V5 (as mais comuns, metade automática ou qualquer habilidade com o atributo à escolha); a dificuldade é o número de sucessos.
 - **Menu de rolagens:** o botão voltou, ao lado do botão de dados do chat.
