@@ -203,6 +203,11 @@ export const _onWillpowerReroll = async (messageId) => {
             roll: newRollData
           })
         }
+        Loom.LoomHooks.callAll('wod5e.willpowerReroll', {
+          messageId: message.id,
+          actorId,
+          total: newRollMessageData.totalResult
+        })
       }
     })
   }

@@ -1,5 +1,7 @@
 import { qs, on, val, get, fadeIn, fadeOut, each } from './utils.js'
 import './scripts/chat-roll-command.js'
+import { initCombat } from './combat/combat.js'
+import { initTiles, tileTests } from './scripts/loom-tiles.js'
 import { registerTooltips } from './scripts/tooltips.js'
 
 // Custom UI Classes
@@ -7,7 +9,7 @@ import { WoDChatLog } from './ui/wod-chat-log.js'
 import { WoDChatMessage } from './ui/wod-chat-message.js'
 import { _onWillpowerReroll } from './scripts/willpower-reroll.js'
 import { _onAnyReroll } from './scripts/any-reroll.js'
-import { loadHotbarDrop, _onRollItemFromMacro } from './scripts/hotbar-drop.js'
+import { _onRollItemFromMacro } from './scripts/hotbar-drop.js'
 import { _rollItem } from './actor/scripts/item-roll.js'
 import { AdjustHunger } from '../macros/adjust-hunger.js'
 import { AdjustRage } from '../macros/adjust-rage.js'
@@ -52,7 +54,6 @@ import { migrateWorld } from './scripts/migration.js'
 import { wod5eAPI } from './api/wod5e-api.js'
 import { WOD5eRoll } from './scripts/system-rolls.js'
 import { _updateCSSVariable, cssVariablesRecord } from './scripts/update-css-variables.js'
-import { _updateToken } from './actor/wta/scripts/forms.js'
 import { RollPromptSockets } from './sockets/roll-prompt.js'
 import { DiceRegistry } from './api/def/dice.js'
 // WOD5E Definitions
@@ -200,6 +201,8 @@ Loom.LoomHooks.once('init', async function () {
         health: { superficial: 0.5, aggravated: 1 },
         willpower: { superficial: 0.5, aggravated: 1 }
       },
+      // What an active tile can ask for
+      tileTests,
       getSheetSchema(actorType) { return null },
       getItemSheetSchema(itemType) { return null },
       async useItem(actorId, itemId) {
@@ -440,9 +443,6 @@ for (const [id, value] of Object.entries(actorTypesList)) {
   // Load keybindings
   loadControls()
 
-  // Load hotbar drop functionality
-  loadHotbarDrop()
-
   // Initialize header font preference on game init
   _updateHeaderFontPreference()
 
@@ -454,6 +454,8 @@ for (const [id, value] of Object.entries(actorTypesList)) {
 
   // Sockets to register
   RollPromptSockets()
+  initCombat()
+  initTiles()
 })
 
 // Anything that needs to run once the world is ready
@@ -506,18 +508,6 @@ Loom.LoomHooks.once('ready', async function () {
       // Update the CSS variable
       _updateCSSVariable(settingId, cssVariable, settingValue)
     })
-  })
-})
-
-Loom.LoomHooks.on('canvasReady', (canvas) => {
-  const tokens = canvas?.stage?.tokens || canvas?.stage?.cast || canvas?.scene?.tokens || []
-
-  tokens.forEach((token) => {
-    if (token?.actor && token?.actor?.type === 'werewolf') {
-      const activeForm = token.actor.system?.activeForm || token.actor.derivedData?.activeForm
-
-      _updateToken(token.actor, activeForm)
-    }
   })
 })
 

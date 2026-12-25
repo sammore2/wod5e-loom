@@ -15,6 +15,9 @@ export class WeaponItemModel extends WoDItemModel {
     // Weapon value
     schema.weaponvalue = new fields.NumberField({ initial: 0 })
 
+    // Fire, sunlight, claws...: always aggravated damage (the combat panel pre-ticks it)
+    schema.aggravated = new fields.BooleanField({ initial: false })
+
     // Item uses
     Object.assign(schema, itemUsesFields())
 

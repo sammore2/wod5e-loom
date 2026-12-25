@@ -219,7 +219,8 @@
       "SelectWeaponType": "Select Weapon Type",
       "Supernatural": "Supernatural",
       "WeaponType": "Weapon Type",
-      "WeaponValue": "Weapon Value"
+      "WeaponValue": "Weapon Value",
+      "Aggravated": "Aggravated damage"
     },
     "Experience": {
       "AddExperience": "Add Experience",
@@ -326,6 +327,15 @@
       "RollIdNotFound": "Roll ID \"{string}\" not found.",
       "StringAlreadyInCurrentGroup": "Actor \"{string}\" is already part of this group.",
       "StringAlreadyInOtherGroup": "Actor \"{string}\" is already in an existing group."
+    },
+    "Tiles": {
+      "Tests": "Tests",
+      "TakeHalf": "Taking half",
+      "ChooseAttribute": "Skill (player picks the attribute)",
+      "TrackChanged": "{track}: {superficial} superficial, {aggravated} aggravated (of {max})",
+      "DamageFailed": "Could not apply the tile damage.",
+      "Track": { "health": "Health", "willpower": "Willpower", "crinosHealth": "Crinos Health" },
+      "Loot": { "pick": "Pick the lock", "force": "Force it open" }
     },
     "RollList": {
       "AddCustomModifier": "Add Custom Modifier",

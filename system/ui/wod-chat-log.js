@@ -24,6 +24,22 @@ export class WoDChatLog extends Loom.LoomSidebarTab {
     }
   }
 
+  /** The Loom calls this on every render of the sidebar: puts the roll menu button beside the chat's own dice button. */
+  _onRender() {
+    document.querySelectorAll('.chat-input-with-roll').forEach((row) => {
+      if (row.querySelector('.wod5e-roll-menu-btn')) return
+      const label = Loom.i18n.localize('WOD5E.RollList.OpenRollMenu')
+      const button = document.createElement('button')
+      button.type = 'button'
+      button.className = 'chat-roll-btn wod5e-roll-menu-btn'
+      button.title = label
+      button.setAttribute('aria-label', label)
+      button.innerHTML = '<i class="rpg-d10"></i>'
+      button.addEventListener('click', _onRenderRollMenu)
+      row.append(button)
+    })
+  }
+
   updateTimestamps() {
     for (const li of document.querySelectorAll('.chat-message[data-message-id]')) {
       const message = Loom.messages.get(li.dataset.messageId)
@@ -116,29 +132,3 @@ export class WoDChatLog extends Loom.LoomSidebarTab {
     return contextOptions
   }
 }
-
-Loom.LoomHooks.on('renderChatInput', (context) => {
-  const html = context.element
-
-  const chatControls = html.querySelectorAll('#chat-controls')
-
-  // If we don't find the chat controls element, do nothing
-  if (!chatControls) return
-
-  // Don't add anything if wod5e-chat-buttons already exists
-  if (html.querySelector('.wod5e-chat-buttons')) return
-
-  // Add the system's custom chat buttons
-  const wod5eChatButtons = document.createElement('div')
-  wod5eChatButtons.innerHTML = `
-    <div class="wod5e-chat-buttons flexrow">
-      <button type="button" class="ui-control icon rpg-d10" data-action="renderRollMenu"
-        data-tooltip aria-label="${Loom.i18n.localize('WOD5E.RollList.OpenRollMenu')}">
-      </button>
-    </div>
-  `
-
-  chatControls.forEach((element) => {
-    element.prepend(wod5eChatButtons)
-  })
-})

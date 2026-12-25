@@ -188,6 +188,18 @@
     "packs/Conditions.sqlite",
     "packs/Macros.sqlite"
   ],
+  "loot": {
+    "itemTypes": ["weapon", "armor", "gear", "talisman"],
+    "coins": [],
+    "deathTypes": ["spc"],
+    "partyTypes": ["mortal", "vampire", "ghoul", "hunter", "werewolf"],
+    "hpPath": "health.value",
+    "quantityPath": "quantity",
+    "checks": [
+      { "id": "pick", "label": "WOD5E.Tiles.Loot.pick" },
+      { "id": "force", "label": "WOD5E.Tiles.Loot.force" }
+    ]
+  },
   "theme": "gothic",
   "outfitItemType": "gear",
   "excludeCharacterSelectTypes": [

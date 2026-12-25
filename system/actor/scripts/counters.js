@@ -1,3 +1,4 @@
+import { trackValue } from '../../combat/combat-logic.js'
 import { updateItemData, getActorItems } from '../../scripts/embedded-items.js'
 
 // Handle all types of resource changes
@@ -46,6 +47,10 @@ export const _onResourceChange = async function (event) {
       systemData[resource].aggravated = 0
       systemData[resource].superficial = systemData[resource].max
     }
+  }
+
+  if (['health', 'willpower', 'crinosHealth'].includes(resource)) {
+    systemData[resource].value = trackValue(systemData[resource])
   }
 
   // Update the actor with the new data
@@ -398,7 +403,8 @@ export const _onSquareCounterChange = async function (event) {
       agg = Math.max(0, agg - 1)
     }
 
-    const newValues = { superficial: sup, aggravated: agg }
+    // `value` is stored too: the server reads it to know when a creature has fallen (loot)
+    const newValues = { superficial: sup, aggravated: agg, value: trackValue({ max, superficial: sup, aggravated: agg }) }
     refreshCounterDOM(parent, fieldStr, newValues)
     queueActorFieldUpdate(actor, [fieldStr], newValues)
     return
@@ -484,7 +490,8 @@ export const _onRemoveSquareCounter = async function (event) {
       agg = Math.max(0, agg - 1)
     }
 
-    const newValues = { superficial: sup, aggravated: agg }
+    // `value` is stored too: the server reads it to know when a creature has fallen (loot)
+    const newValues = { superficial: sup, aggravated: agg, value: trackValue({ max, superficial: sup, aggravated: agg }) }
     refreshCounterDOM(parent, fieldStr, newValues)
     queueActorFieldUpdate(actor, [fieldStr], newValues)
     return

@@ -219,7 +219,8 @@
       "SelectWeaponType": "Selecione o Tipo de Arma",
       "Supernatural": "Sobrenatural",
       "WeaponType": "Tipo de Arma",
-      "WeaponValue": "Valor da Arma"
+      "WeaponValue": "Valor da Arma",
+      "Aggravated": "Dano agravado"
     },
     "Experience": {
       "AddExperience": "Adicionar Experiência",
@@ -326,6 +327,15 @@
       "RollIdNotFound": "ID de rolagem \"{string}\" não encontrado.",
       "StringAlreadyInCurrentGroup": "O ator \"{string}\" já faz parte deste grupo.",
       "StringAlreadyInOtherGroup": "O ator \"{string}\" já está em um grupo existente."
+    },
+    "Tiles": {
+      "Tests": "Testes",
+      "TakeHalf": "Metade automática",
+      "ChooseAttribute": "Habilidade (jogador escolhe o atributo)",
+      "TrackChanged": "{track}: {superficial} superficial, {aggravated} agravado (de {max})",
+      "DamageFailed": "Não consegui aplicar o dano do tile.",
+      "Track": { "health": "Vitalidade", "willpower": "Força de Vontade", "crinosHealth": "Vitalidade Crinos" },
+      "Loot": { "pick": "Arrombar a fechadura", "force": "Forçar a abertura" }
     },
     "RollList": {
       "AddCustomModifier": "Adicionar Modificador Personalizado",

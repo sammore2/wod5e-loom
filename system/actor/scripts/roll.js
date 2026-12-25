@@ -136,7 +136,7 @@ export const _onConfirmRoll = async function (dataset, actor) {
   }
 
   // Send the roll to the system
-  WOD5eDice.Roll({
+  return WOD5eDice.Roll({
     basicDice,
     advancedDice,
     actor,

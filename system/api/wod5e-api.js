@@ -295,7 +295,7 @@ export class wod5eAPI {
       // Join the selectors
       modifiedDataset.selectors = [...new Set(selectorsArray)].join(' ')
 
-      await _onConfirmRoll(modifiedDataset, actor)
+      return _onConfirmRoll(modifiedDataset, actor)
     }
   }
 

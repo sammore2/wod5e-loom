@@ -3,6 +3,17 @@
 All notable changes to this project are documented here.
 Each release tag `vX.Y.Z` publishes the section headed `## [X.Y.Z]` as its release notes.
 
+## [Unreleased]
+
+### Added
+- **Loot (Loom 4):** baús, objetos e SPCs caídos podem guardar armas, armaduras, equipamentos e talismãs. Não há moedas. Trancas abrem com a chave, pelo Narrador, com Destreza + Ladroagem ou com Força + Atletismo.
+- **Testes em tiles (Loom 4):** um tile pode pedir uma parada de dados do V5 (as mais comuns, metade automática ou qualquer habilidade com o atributo à escolha); a dificuldade é o número de sucessos.
+- **Menu de rolagens:** o botão voltou, ao lado do botão de dados do chat.
+
+### Fixed
+- **Dano de tiles:** armadilhas agora marcam as caixas de Vitalidade ou Força de Vontade; antes o dano sumia. Vampiros sofrem metade do dano superficial.
+- **Críticos:** pares de 10 eram contados duas vezes no total usado para comparar com a dificuldade (o card mostrava o valor certo).
+
 ## [2.1.4]
 
 ### Changed

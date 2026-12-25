@@ -29,22 +29,6 @@ class WOD5eRoll extends Loom.Roll {
 
   /** @override */
 
-  async _evaluate(options = {}) {
-    await super._evaluate(options)
-
-    if (this.system !== undefined) {
-      const crits = this.dice
-        .filter((d) => d.gameSystem === this.system)
-        .flatMap((d) => d.results.filter((r) => r.result === 10 && r.active)).length
-
-      this._total += Math.floor(crits / 2) * 2
-    }
-
-    return this
-  }
-
-  /** @override */
-
   _evaluateTotal() {
     const total = super._evaluateTotal()
 
